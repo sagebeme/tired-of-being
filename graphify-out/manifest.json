@@ -1,9 +1,9 @@
 {
   "content/book.json": {
-    "mtime": 1796461883.448263,
-    "seen": 1796462378.3608494,
-    "ast_hash": "0397eb9c56541b31b4946206c744c47b",
-    "semantic_hash": "0397eb9c56541b31b4946206c744c47b"
+    "mtime": 1796477670.4264324,
+    "seen": 1796478194.2638044,
+    "ast_hash": "a7ced70f407d9891edce8b6ab7993484",
+    "semantic_hash": "a7ced70f407d9891edce8b6ab7993484"
   },
   "content/chapters/a-pause-not-an-end.md": {
     "mtime": 1796458228.2563832,
@@ -12,10 +12,10 @@
     "semantic_hash": "659d27af659d235f9046660271fc42b6"
   },
   "content/chapters/a-world-not-built-for-you.md": {
-    "mtime": 1796458228.429496,
-    "seen": 1796460162.5062363,
-    "ast_hash": "265e1fd6a972edf03fa740c3be7ff1af",
-    "semantic_hash": "265e1fd6a972edf03fa740c3be7ff1af"
+    "mtime": 1796476632.853513,
+    "seen": 1796478194.2638044,
+    "ast_hash": "b1b05a745b330a1b9d21c69606c66739",
+    "semantic_hash": "b1b05a745b330a1b9d21c69606c66739"
   },
   "content/chapters/acedia.md": {
     "mtime": 1796459607.9498732,
@@ -30,10 +30,10 @@
     "semantic_hash": "4c0d9e07d9e356e0d21ad6d3a2ddadec"
   },
   "content/chapters/before-we-start.md": {
-    "mtime": 1796458619.3039424,
-    "seen": 1796460162.5062363,
-    "ast_hash": "08bcb74a202e715e6390a04e6c957a83",
-    "semantic_hash": "08bcb74a202e715e6390a04e6c957a83"
+    "mtime": 1796476594.8946996,
+    "seen": 1796478194.2638044,
+    "ast_hash": "5aa92cc82b8cf8862c330cc78e0ea433",
+    "semantic_hash": "5aa92cc82b8cf8862c330cc78e0ea433"
   },
   "content/chapters/dukkha.md": {
     "mtime": 1796459287.9961739,
@@ -256,5 +256,137 @@
     "seen": 1796462378.361828,
     "ast_hash": "e76271edaa968cb25085ccc9651fe471",
     "semantic_hash": "e76271edaa968cb25085ccc9651fe471"
+  },
+  "content/chapters/after-the-mask.md": {
+    "mtime": 1796476417.1163392,
+    "seen": 1796478194.2638044,
+    "ast_hash": "b2c86a8d5a141fa739f4af19641fddf8",
+    "semantic_hash": "b2c86a8d5a141fa739f4af19641fddf8"
+  },
+  "content/chapters/after-the-storm.md": {
+    "mtime": 1796476363.8058174,
+    "seen": 1796478194.2638044,
+    "ast_hash": "0a2e02a3f398afa8f8dd732e60b5c4bc",
+    "semantic_hash": "0a2e02a3f398afa8f8dd732e60b5c4bc"
+  },
+  "content/chapters/asking-directly.md": {
+    "mtime": 1796476426.1740344,
+    "seen": 1796478194.2638044,
+    "ast_hash": "0ee91fc2fcacb8d4dbc575eaa23e25cc",
+    "semantic_hash": "0ee91fc2fcacb8d4dbc575eaa23e25cc"
+  },
+  "content/chapters/burden-and-belonging.md": {
+    "mtime": 1796476366.5872207,
+    "seen": 1796478194.2638044,
+    "ast_hash": "244c6589de049af058b1177501265531",
+    "semantic_hash": "244c6589de049af058b1177501265531"
+  },
+  "content/chapters/deep-interests.md": {
+    "mtime": 1796476509.737441,
+    "seen": 1796478194.2638044,
+    "ast_hash": "206de10ba6a87c562a64f842b2f3a805",
+    "semantic_hash": "206de10ba6a87c562a64f842b2f3a805"
+  },
+  "content/chapters/escape-from-self.md": {
+    "mtime": 1796476253.7993276,
+    "seen": 1796478194.2638044,
+    "ast_hash": "4728d73ae04c081c76313d7f77d46caf",
+    "semantic_hash": "4728d73ae04c081c76313d7f77d46caf"
+  },
+  "content/chapters/late-diagnosis.md": {
+    "mtime": 1796476966.80529,
+    "seen": 1796478194.2638044,
+    "ast_hash": "f6b39be5787e1b3f465855566a455d91",
+    "semantic_hash": "f6b39be5787e1b3f465855566a455d91"
+  },
+  "content/chapters/misread.md": {
+    "mtime": 1796476417.1202621,
+    "seen": 1796478194.2638044,
+    "ast_hash": "f3adb3de47330313e22b12a5392c8bce",
+    "semantic_hash": "f3adb3de47330313e22b12a5392c8bce"
+  },
+  "content/chapters/psychache.md": {
+    "mtime": 1796476306.4927785,
+    "seen": 1796478194.2638044,
+    "ast_hash": "2ef8c1ad363229c0ea33fd2b4a002f5e",
+    "semantic_hash": "2ef8c1ad363229c0ea33fd2b4a002f5e"
+  },
+  "content/chapters/still-curious.md": {
+    "mtime": 1796477530.6734602,
+    "seen": 1796478194.2638044,
+    "ast_hash": "67cf6c7368fd8d261f8ef3e92c8662a9",
+    "semantic_hash": "67cf6c7368fd8d261f8ef3e92c8662a9"
+  },
+  "content/chapters/the-conversation-table.md": {
+    "mtime": 1796476726.9171486,
+    "seen": 1796478194.2638044,
+    "ast_hash": "09613fa8086bc0a1dabf6df0262b6f28",
+    "semantic_hash": "09613fa8086bc0a1dabf6df0262b6f28"
+  },
+  "content/chapters/the-quiet-version.md": {
+    "mtime": 1796476308.1157897,
+    "seen": 1796478194.2638044,
+    "ast_hash": "a818e427a4266f61723d5010100b03a0",
+    "semantic_hash": "a818e427a4266f61723d5010100b03a0"
+  },
+  "content/chapters/the-sensory-world.md": {
+    "mtime": 1796477060.4284184,
+    "seen": 1796478194.2638044,
+    "ast_hash": "d12e3fb09c5475b1e3590cdf7c509a19",
+    "semantic_hash": "d12e3fb09c5475b1e3590cdf7c509a19"
+  },
+  "content/chapters/the-sting.md": {
+    "mtime": 1796477375.7581573,
+    "seen": 1796478194.2638044,
+    "ast_hash": "d0bb293a12b262eb7de01f11934e21ea",
+    "semantic_hash": "d0bb293a12b262eb7de01f11934e21ea"
+  },
+  "content/chapters/the-story-of-you.md": {
+    "mtime": 1796475989.2942226,
+    "seen": 1796478194.2638044,
+    "ast_hash": "b6f4f765257f7fe53e5197447753e6eb",
+    "semantic_hash": "b6f4f765257f7fe53e5197447753e6eb"
+  },
+  "content/chapters/time-blindness.md": {
+    "mtime": 1796477375.7655973,
+    "seen": 1796478194.2638044,
+    "ast_hash": "e0379c1dff93296600e90c6afe135cfc",
+    "semantic_hash": "e0379c1dff93296600e90c6afe135cfc"
+  },
+  "content/chapters/what-actually-helps.md": {
+    "mtime": 1796475972.932011,
+    "seen": 1796478194.2638044,
+    "ast_hash": "67fffe6114a9eec40f7c2d6903938b96",
+    "semantic_hash": "67fffe6114a9eec40f7c2d6903938b96"
+  },
+  "content/chapters/why-sad-songs-help.md": {
+    "mtime": 1796476726.9146752,
+    "seen": 1796478194.2638044,
+    "ast_hash": "2fc4c1b3278dbd356fb37c605a21299a",
+    "semantic_hash": "2fc4c1b3278dbd356fb37c605a21299a"
+  },
+  "content/chapters/your-own-field-notes.md": {
+    "mtime": 1796476909.4536228,
+    "seen": 1796478194.2638044,
+    "ast_hash": "3d317b954045758559270dec34378337",
+    "semantic_hash": "3d317b954045758559270dec34378337"
+  },
+  "content/posts/2026-12-05-phase-5-different-minds.md": {
+    "mtime": 1796477543.4632561,
+    "seen": 1796478194.2638044,
+    "ast_hash": "44142ce391b05e79031165f1b8919402",
+    "semantic_hash": "44142ce391b05e79031165f1b8919402"
+  },
+  "content/posts/2026-12-05-phase-6-wanting-it-to-stop.md": {
+    "mtime": 1796477146.0501003,
+    "seen": 1796478194.2638044,
+    "ast_hash": "58c997cbf567df99f9138f5f6f6e04e8",
+    "semantic_hash": "58c997cbf567df99f9138f5f6f6e04e8"
+  },
+  "content/posts/2026-12-05-phase-7-stories-we-tell.md": {
+    "mtime": 1796477146.3994508,
+    "seen": 1796478194.2638044,
+    "ast_hash": "15277c3e7a8096e0ab125156d509f90f",
+    "semantic_hash": "15277c3e7a8096e0ab125156d509f90f"
   }
 }
