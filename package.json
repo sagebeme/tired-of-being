@@ -1,0 +1,19 @@
+{
+  "name": "tired-of-being",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tired of Being: an open, evergreen book by Sage Muchachos, built as a static site.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs map && node scripts/check.mjs phase1 && node scripts/check.mjs site && node scripts/check.mjs links && node scripts/check.mjs graph",
+    "test": "node --test \"test/*.test.mjs\"",
+    "serve": "npx --yes http-server _site -p 8080 -c-1"
+  },
+  "dependencies": {
+    "marked": "^15.0.12"
+  }
+}
