@@ -1,0 +1,206 @@
+{
+  "content/book.json": {
+    "mtime": 1796459637.722386,
+    "seen": 1796460162.5062363,
+    "ast_hash": "41f0a644be437c8993d5ee156393e27c",
+    "semantic_hash": "41f0a644be437c8993d5ee156393e27c"
+  },
+  "content/chapters/a-pause-not-an-end.md": {
+    "mtime": 1796458228.2563832,
+    "seen": 1796460162.5062363,
+    "ast_hash": "659d27af659d235f9046660271fc42b6",
+    "semantic_hash": "659d27af659d235f9046660271fc42b6"
+  },
+  "content/chapters/a-world-not-built-for-you.md": {
+    "mtime": 1796458228.429496,
+    "seen": 1796460162.5062363,
+    "ast_hash": "265e1fd6a972edf03fa740c3be7ff1af",
+    "semantic_hash": "265e1fd6a972edf03fa740c3be7ff1af"
+  },
+  "content/chapters/acedia.md": {
+    "mtime": 1796459607.9498732,
+    "seen": 1796460162.5062363,
+    "ast_hash": "8a57211351cc2cb79fd39fa6596c6b10",
+    "semantic_hash": "8a57211351cc2cb79fd39fa6596c6b10"
+  },
+  "content/chapters/be-cool-not-weird.md": {
+    "mtime": 1796458228.545183,
+    "seen": 1796460162.5062363,
+    "ast_hash": "4c0d9e07d9e356e0d21ad6d3a2ddadec",
+    "semantic_hash": "4c0d9e07d9e356e0d21ad6d3a2ddadec"
+  },
+  "content/chapters/before-we-start.md": {
+    "mtime": 1796458619.3039424,
+    "seen": 1796460162.5062363,
+    "ast_hash": "08bcb74a202e715e6390a04e6c957a83",
+    "semantic_hash": "08bcb74a202e715e6390a04e6c957a83"
+  },
+  "content/chapters/dukkha.md": {
+    "mtime": 1796459287.9961739,
+    "seen": 1796460162.5062363,
+    "ast_hash": "7678fea59b8f94159949d2e43af9e331",
+    "semantic_hash": "7678fea59b8f94159949d2e43af9e331"
+  },
+  "content/chapters/field-notes-one.md": {
+    "mtime": 1796458634.0865726,
+    "seen": 1796460162.5062363,
+    "ast_hash": "462ddec1bf9b22c9c256a08101417c79",
+    "semantic_hash": "462ddec1bf9b22c9c256a08101417c79"
+  },
+  "content/chapters/five-kinds-of-tired.md": {
+    "mtime": 1796458228.8744493,
+    "seen": 1796460162.5062363,
+    "ast_hash": "f155bb05233336b62d67070a850f5c60",
+    "semantic_hash": "f155bb05233336b62d67070a850f5c60"
+  },
+  "content/chapters/i-am-because-we-are.md": {
+    "mtime": 1796459344.0966227,
+    "seen": 1796460162.5062363,
+    "ast_hash": "64f257143d31ab0416fdb695cbc74d3a",
+    "semantic_hash": "64f257143d31ab0416fdb695cbc74d3a"
+  },
+  "content/chapters/letting-go.md": {
+    "mtime": 1796459319.0941331,
+    "seen": 1796460162.5062363,
+    "ast_hash": "357b43d45af647d5da27b24453db2e84",
+    "semantic_hash": "357b43d45af647d5da27b24453db2e84"
+  },
+  "content/chapters/love-your-fate.md": {
+    "mtime": 1796459605.6109533,
+    "seen": 1796460162.5062363,
+    "ast_hash": "669c015e36489b6667986e19e943a761",
+    "semantic_hash": "669c015e36489b6667986e19e943a761"
+  },
+  "content/chapters/meaning-under-pressure.md": {
+    "mtime": 1796459169.9799693,
+    "seen": 1796460162.5062363,
+    "ast_hash": "43d2d41a0a18582d6356b8c8c8193f85",
+    "semantic_hash": "43d2d41a0a18582d6356b8c8c8193f85"
+  },
+  "content/chapters/sleep-that-doesnt-fix-it.md": {
+    "mtime": 1796459077.2839735,
+    "seen": 1796460162.5062363,
+    "ast_hash": "9ce469f348bb9121caa4edce6be6b233",
+    "semantic_hash": "9ce469f348bb9121caa4edce6be6b233"
+  },
+  "content/chapters/smiling-for-a-living.md": {
+    "mtime": 1796459486.2072866,
+    "seen": 1796460162.5062363,
+    "ast_hash": "aac3c185c2fa40374902994fc3fa3eb4",
+    "semantic_hash": "aac3c185c2fa40374902994fc3fa3eb4"
+  },
+  "content/chapters/the-body-keeps-the-bill.md": {
+    "mtime": 1796458620.0714962,
+    "seen": 1796460162.5062363,
+    "ast_hash": "864bbbd679d09de98b700a47850198d8",
+    "semantic_hash": "864bbbd679d09de98b700a47850198d8"
+  },
+  "content/chapters/the-boulder.md": {
+    "mtime": 1796459506.35516,
+    "seen": 1796460162.5062363,
+    "ast_hash": "f2c42ff440198eb033b3bf32e96a7a5b",
+    "semantic_hash": "f2c42ff440198eb033b3bf32e96a7a5b"
+  },
+  "content/chapters/the-despair-of-being-a-self.md": {
+    "mtime": 1796459117.2295554,
+    "seen": 1796460162.5062363,
+    "ast_hash": "fca270fbc40c39aefc6ad71e42879eb6",
+    "semantic_hash": "fca270fbc40c39aefc6ad71e42879eb6"
+  },
+  "content/chapters/the-loop.md": {
+    "mtime": 1796459186.3777978,
+    "seen": 1796460162.5062363,
+    "ast_hash": "2d1ad36941e717c3adb60811571c7b88",
+    "semantic_hash": "2d1ad36941e717c3adb60811571c7b88"
+  },
+  "content/chapters/the-mask.md": {
+    "mtime": 1796458229.05125,
+    "seen": 1796460162.5062363,
+    "ast_hash": "d4f7523885f29cff90163dc8bee9360d",
+    "semantic_hash": "d4f7523885f29cff90163dc8bee9360d"
+  },
+  "content/chapters/the-pessimists.md": {
+    "mtime": 1796459598.089012,
+    "seen": 1796460162.5062363,
+    "ast_hash": "8d61a56c44a022104117992d44d0e2ef",
+    "semantic_hash": "8d61a56c44a022104117992d44d0e2ef"
+  },
+  "content/chapters/the-sentence.md": {
+    "mtime": 1796458229.092005,
+    "seen": 1796460162.5062363,
+    "ast_hash": "aa0b54b769634497fb64521e1a8c45b8",
+    "semantic_hash": "aa0b54b769634497fb64521e1a8c45b8"
+  },
+  "content/chapters/the-spoon-economy.md": {
+    "mtime": 1796459326.6125567,
+    "seen": 1796460162.5062363,
+    "ast_hash": "a5144660ed50684b9ab136ea5a9210dc",
+    "semantic_hash": "a5144660ed50684b9ab136ea5a9210dc"
+  },
+  "content/chapters/the-weight-of-choosing.md": {
+    "mtime": 1796459661.2531807,
+    "seen": 1796460162.5062363,
+    "ast_hash": "8935af9137f6fb7d1b3b73dc96864fcc",
+    "semantic_hash": "8935af9137f6fb7d1b3b73dc96864fcc"
+  },
+  "content/chapters/what-rest-actually-is.md": {
+    "mtime": 1796459665.707399,
+    "seen": 1796460162.5062363,
+    "ast_hash": "9ea6a621cc40bbaad550aaaefbe16fe6",
+    "semantic_hash": "9ea6a621cc40bbaad550aaaefbe16fe6"
+  },
+  "content/chapters/when-colour-drains-out.md": {
+    "mtime": 1796459128.9562478,
+    "seen": 1796460162.5062363,
+    "ast_hash": "d051d6e23495925d8718eb43a6a2112f",
+    "semantic_hash": "d051d6e23495925d8718eb43a6a2112f"
+  },
+  "content/chapters/why-try.md": {
+    "mtime": 1796459264.16569,
+    "seen": 1796460162.5062363,
+    "ast_hash": "a6ae5bc75a328ffb9f465a997e404dc4",
+    "semantic_hash": "a6ae5bc75a328ffb9f465a997e404dc4"
+  },
+  "content/pages/about.md": {
+    "mtime": 1796458283.6564136,
+    "seen": 1796460162.5062363,
+    "ast_hash": "e58a43ec47995973d4a5a60d9b5d0114",
+    "semantic_hash": "e58a43ec47995973d4a5a60d9b5d0114"
+  },
+  "content/pages/help.md": {
+    "mtime": 1796458281.1223862,
+    "seen": 1796460162.5062363,
+    "ast_hash": "d003b3ab69f46d0994df6c85e9866f03",
+    "semantic_hash": "d003b3ab69f46d0994df6c85e9866f03"
+  },
+  "content/pages/shelf.md": {
+    "mtime": 1796459326.8446739,
+    "seen": 1796460162.5062363,
+    "ast_hash": "7c445d6901e6260a0d011a6e3e4b6338",
+    "semantic_hash": "7c445d6901e6260a0d011a6e3e4b6338"
+  },
+  "content/posts/2026-12-05-phase-1-naming-it.md": {
+    "mtime": 1796458294.338469,
+    "seen": 1796460162.5062363,
+    "ast_hash": "606caae07f700454a0d5c2ec9afcd620",
+    "semantic_hash": "606caae07f700454a0d5c2ec9afcd620"
+  },
+  "content/posts/2026-12-05-phase-2-machinery.md": {
+    "mtime": 1796459689.2808506,
+    "seen": 1796460162.5062363,
+    "ast_hash": "d25dfbcab3493f983b3b289f21bcd093",
+    "semantic_hash": "d25dfbcab3493f983b3b289f21bcd093"
+  },
+  "content/posts/2026-12-05-phase-3-why-exist.md": {
+    "mtime": 1796459689.5782607,
+    "seen": 1796460162.5062363,
+    "ast_hash": "e78b124602330a3f47e83eeb6890cb41",
+    "semantic_hash": "e78b124602330a3f47e83eeb6890cb41"
+  },
+  "content/posts/2026-12-05-the-map.md": {
+    "mtime": 1796458284.6957357,
+    "seen": 1796460162.5062363,
+    "ast_hash": "92f23479a46016c862d0344c7a6691e0",
+    "semantic_hash": "92f23479a46016c862d0344c7a6691e0"
+  }
+}
