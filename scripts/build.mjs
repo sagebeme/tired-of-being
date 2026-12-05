@@ -58,6 +58,7 @@ function layout({ title, path, body, description = book.subtitle }) {
 <meta name="description" content="${esc(description)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="alternate" type="application/rss+xml" title="${esc(book.title)} blog" href="/blog/feed.xml">
 </head>
@@ -65,7 +66,7 @@ function layout({ title, path, body, description = book.subtitle }) {
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <a class="brand" href="/">${RIBBON}<span>Tired <em>of</em> Being</span></a>
-  <nav aria-label="Main">${nav}<a class="nav-help" href="/help/">Need help now?</a></nav>
+  <nav aria-label="Main">${nav}<a class="nav-help" href="/help/">Need help now?</a><button class="theme-toggle" type="button" data-theme-toggle hidden>Theme</button></nav>
 </header>
 <main id="main">
 ${body}
@@ -74,6 +75,29 @@ ${body}
   <p class="foot-help">This book talks about exhaustion and suicide, never about methods. If you're struggling right now, <a href="/help/">find a helpline</a>. You don't need to be in crisis to call.</p>
   <p>${esc(book.title)} by ${esc(book.author)} · free and open on <a href="${REPO}">GitHub</a> · <a href="/blog/feed.xml">RSS</a></p>
 </footer>
+<script>
+// Light/dark switch: the reader's choice is saved; with no choice the device setting is used.
+(function () {
+  var button = document.querySelector('[data-theme-toggle]');
+  var root = document.documentElement;
+  var media = matchMedia('(prefers-color-scheme: dark)');
+  function current() { return root.dataset.theme || (media.matches ? 'dark' : 'light'); }
+  function label() {
+    var next = current() === 'dark' ? 'light' : 'dark';
+    button.textContent = next === 'dark' ? 'Dark mode' : 'Light mode';
+    button.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+  }
+  button.hidden = false;
+  label();
+  button.addEventListener('click', function () {
+    var next = current() === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) { /* storage blocked: switch still works for this page */ }
+    label();
+  });
+  media.addEventListener('change', label);
+})();
+</script>
 </body>
 </html>
 `;

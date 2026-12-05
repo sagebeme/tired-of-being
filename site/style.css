@@ -23,8 +23,17 @@
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --measure: 38rem;
 }
+/* Dark theme: follows the device unless the reader picks one with the header switch
+   (stored as data-theme on <html>). Both selectors share one set of values. */
+:root { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #121117; --paper-2: #1b1a22; --ink: #ece9f2; --muted: #a6a2b3; --rule: #34313f;
+  --teal: #4fb3b5; --purple: #a88bd8; --ask: #8db4e0; --pause: #f2c230;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --paper: #121117; --paper-2: #1b1a22; --ink: #ece9f2; --muted: #a6a2b3; --rule: #34313f;
     --teal: #4fb3b5; --purple: #a88bd8; --ask: #8db4e0; --pause: #f2c230;
   }
@@ -201,3 +210,11 @@ a:hover { color: var(--teal); }
 .swatch-ribbon svg { width: 1.3rem; height: 1.75rem; }
 .swatches h3 { margin: 0 0 .25rem; font-weight: 400; font-size: 1.15rem; }
 .swatches p { margin: 0; font-size: .98rem; color: var(--muted); }
+
+/* Theme switch */
+.theme-toggle {
+  font: 600 .85rem/1 var(--sans); color: var(--muted); background: none; cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 3px; padding: .3rem .6rem; display: inline-flex; gap: .4rem; align-items: center;
+}
+.theme-toggle:hover { color: var(--ink); border-color: var(--purple); }
+.theme-toggle::before { content: ""; width: .8rem; height: .8rem; border-radius: 50%; background: linear-gradient(90deg, var(--ink) 50%, transparent 50%); box-shadow: inset 0 0 0 1.5px var(--ink); }
