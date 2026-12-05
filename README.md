@@ -20,7 +20,11 @@ An open, evergreen book by **Sage Muchachos**: a curious field guide to why that
 | 6 | Wanting It to Stop | What is the wish for relief asking for, and what answers it? |
 | 7 | Stories We Tell | How do people turn the heaviest feelings into something shared? |
 
-54 chapters, planned at over 300 pages. The full map, with every chapter's question and summary, is in [`content/book.json`](content/book.json).
+55 chapters, planned at about 362 pages. The full map, with every chapter's question and summary, is in [`content/book.json`](content/book.json).
+
+**Progress:** Phases 1 to 4 are written: 34 of 55 chapters, about 246 of the planned pages. Phases 5 to 7 are mapped but not written yet. The site's home page shows the same count as a "battery" bar.
+
+Chapters written by helper agents (Phases 2 to 4) were fact-checked before publishing: every named study, date and quote was checked against its source, and wrong ones were fixed or cut.
 
 ## What's in the repo
 
@@ -50,6 +54,20 @@ python -m http.server 8080 -d _site   # preview at http://localhost:8080
 ```
 
 Pushing to `main` publishes the site with GitHub Actions (`.github/workflows/pages.yml`).
+
+## The design
+
+The colours come from suicide-prevention awareness ribbons, so the site doesn't look casual:
+
+- **Teal and purple** (prevention, support, remembrance): the main colours and the ribbon stripe.
+- **Yellow** (reaching out): the help link, the PAUSE boxes and the help band in every footer.
+- **Orange** with yellow (World Suicide Prevention Day): accents.
+
+Red and black are left out because they belong to veterans' awareness. The site has a **light and dark mode**: it follows your device setting, and the "Light mode" / "Dark mode" button in the menu overrides it (your choice is remembered in the browser).
+
+## The knowledge graph
+
+`graphify-out/` is a map of how the book's ideas, studies and sources connect, built with graphify (a Claude Code skill) from the files in `content/`. The site shows it at `/graph/`. After adding chapters, rebuild it with graphify (run on `content/`), then `npm run build` copies `graphify-out/graph.html` into the site and `node scripts/check.mjs graph` checks it.
 
 ## Writing a chapter
 
