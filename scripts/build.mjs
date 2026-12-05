@@ -260,7 +260,10 @@ const graphHtml = join(ROOT, 'graphify-out', 'graph.html');
 const hasGraph = existsSync(graphHtml);
 if (hasGraph) {
   mkdirSync(join(OUT, 'graph', 'map'), { recursive: true });
-  copyFileSync(graphHtml, join(OUT, 'graph', 'map', 'index.html'));
+  // graphify's sidebar lets a long neighbour list spill over the Communities list
+  // in short windows; scroll the info panel instead and keep room for the rest.
+  const sidebarFix = '<style>#info-panel{flex:0 1 auto;overflow-y:auto;max-height:55%}#legend-wrap{min-height:120px}#stats{flex-shrink:0}</style>';
+  writeFileSync(join(OUT, 'graph', 'map', 'index.html'), readFileSync(graphHtml, 'utf8').replace('</head>', `${sidebarFix}</head>`));
 }
 const report = join(ROOT, 'graphify-out', 'GRAPH_REPORT.md');
 layout({
