@@ -65,6 +65,14 @@ Other people have walked this ground. This is the reading list behind the book: 
 **Viktor Frankl — *Man's Search for Meaning* (1946)** → Phase 3 "Meaning Under Pressure"
 **John Mbiti — *African Religions and Philosophy* (1969)** → Phase 3 "I Am Because We Are"
 
+## On letting go
+
+**David R. Hawkins — *Letting Go: The Pathway of Surrender* (2012)**
+*Borrowed:* the idea that much of our weight comes from *resisting* feelings, and the practice of letting a feeling be until it passes. We treat this as Reading, not Evidence, and we don't use his "Map of Consciousness" numbers, which have no scientific support. → Phase 3 "Letting Go"
+
+**Steven C. Hayes — *A Liberated Mind* (2019), and the research behind acceptance and commitment therapy**
+*Borrowed:* experiential avoidance, and acceptance paired with committed action: the tested cousin of Hawkins's surrender. → Phase 3 "Letting Go", Phase 6 "What Actually Helps"
+
 ## On wanting it to stop
 
 **Matt Haig — *Reasons to Stay Alive* (2015)**
