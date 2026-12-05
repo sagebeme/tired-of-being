@@ -1,9 +1,9 @@
 {
   "content/book.json": {
-    "mtime": 1796459637.722386,
-    "seen": 1796460162.5062363,
-    "ast_hash": "41f0a644be437c8993d5ee156393e27c",
-    "semantic_hash": "41f0a644be437c8993d5ee156393e27c"
+    "mtime": 1796461883.448263,
+    "seen": 1796462378.3608494,
+    "ast_hash": "0397eb9c56541b31b4946206c744c47b",
+    "semantic_hash": "0397eb9c56541b31b4946206c744c47b"
   },
   "content/chapters/a-pause-not-an-end.md": {
     "mtime": 1796458228.2563832,
@@ -202,5 +202,59 @@
     "seen": 1796460162.5062363,
     "ast_hash": "92f23479a46016c862d0344c7a6691e0",
     "semantic_hash": "92f23479a46016c862d0344c7a6691e0"
+  },
+  "content/chapters/despair-as-a-social-fact.md": {
+    "mtime": 1796461018.3726451,
+    "seen": 1796462378.3608494,
+    "ast_hash": "a5be3330ba4b03f732c574a3f3b16adb",
+    "semantic_hash": "a5be3330ba4b03f732c574a3f3b16adb"
+  },
+  "content/chapters/faith-and-doubt.md": {
+    "mtime": 1796461736.096948,
+    "seen": 1796462378.3608494,
+    "ast_hash": "a052456aac539d71065011d9e660bd10",
+    "semantic_hash": "a052456aac539d71065011d9e660bd10"
+  },
+  "content/chapters/lonely-together.md": {
+    "mtime": 1796461747.3484952,
+    "seen": 1796462378.3608494,
+    "ast_hash": "f57c23b2ca50924019c85c0aaa4e4070",
+    "semantic_hash": "f57c23b2ca50924019c85c0aaa4e4070"
+  },
+  "content/chapters/men-dont-cry.md": {
+    "mtime": 1796461770.425564,
+    "seen": 1796462378.3608494,
+    "ast_hash": "51da33f70bca7daf14de1a664e13c4f4",
+    "semantic_hash": "51da33f70bca7daf14de1a664e13c4f4"
+  },
+  "content/chapters/scarcity.md": {
+    "mtime": 1796461213.4662168,
+    "seen": 1796462378.3608494,
+    "ast_hash": "b8c5d226b242ec0251106acff985e345",
+    "semantic_hash": "b8c5d226b242ec0251106acff985e345"
+  },
+  "content/chapters/the-burnout-society.md": {
+    "mtime": 1796461770.4265337,
+    "seen": 1796462378.3608494,
+    "ast_hash": "65ddb53568c92746fbac4c7601b0839e",
+    "semantic_hash": "65ddb53568c92746fbac4c7601b0839e"
+  },
+  "content/chapters/the-feed.md": {
+    "mtime": 1796461786.443882,
+    "seen": 1796462378.3608494,
+    "ast_hash": "939db12164ab2ee4fbc2f2205db353ac",
+    "semantic_hash": "939db12164ab2ee4fbc2f2205db353ac"
+  },
+  "content/chapters/the-strong-one.md": {
+    "mtime": 1796461322.8706503,
+    "seen": 1796462378.3608494,
+    "ast_hash": "3d37d6dad43052d2822ce2e2929d957a",
+    "semantic_hash": "3d37d6dad43052d2822ce2e2929d957a"
+  },
+  "content/posts/2026-12-05-phase-4-world-is-heavy.md": {
+    "mtime": 1796461884.7312663,
+    "seen": 1796462378.361828,
+    "ast_hash": "e76271edaa968cb25085ccc9651fe471",
+    "semantic_hash": "e76271edaa968cb25085ccc9651fe471"
   }
 }

@@ -1,156 +1,200 @@
 # Graph Report - content  (2026-12-05)
 
 ## Corpus Check
-- 34 files · ~60,178 words
+- 43 files · ~81,591 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 288 nodes · 511 edges · 16 communities
-- Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 37 edges (avg confidence: 0.79)
+- 464 nodes · 744 edges · 28 communities (23 shown, 5 thin omitted)
+- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 61 edges (avg confidence: 0.84)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- Neurodivergence and Mismatch
-- Belonging and Being Seen
-- Masks and Performance
-- Decision Fatigue and Replication
+- Men, Silence and Help-Seeking
+- Meaning Under Pressure
 - Relief, Escape and Psychache
-- Rest and Recovery
-- Rumination and Worry
-- Helplessness and Hope
-- How the Book Works
-- Anhedonia and Pleasure
-- Pessimism
-- Energy Budgets and Chronic Illness
-- Acedia and Burnout
-- Meaning and Survival
+- Neurodivergence and Mismatch
+- Belonging, Cool and Faith
 - Emotional Labour at Work
-- Acceptance and Amor Fati
+- Sleep and Fatigue
+- Social Media and the Feed
+- Camus and the Absurd
+- Ubuntu and Loneliness
+- Acedia
+- Scarcity and Money
+- Stress and Burnout
+- Despair as a Social Fact
+- Rest, Spoons and Help
+- Decision Fatigue and Replication
+- How the Book Works
+- Anhedonia and Wanting
+- Recovery Experiences
+- Helplessness and Hopelessness
+- Energy Budgets
+- The Strong One
+- Control and Hope
+- Pacing and ME/CFS
+- Community Duty and Strength
+- Mental Fatigue and Effort
+- Restorative Rest
+- Breaks and Holidays
 
 ## God Nodes (most connected - your core abstractions)
-1. `What Rest Actually Is` - 29 edges
-2. `The Weight of Choosing` - 28 edges
-3. `The Shelf (reading list)` - 26 edges
-4. `The Loop` - 21 edges
-5. `The Sentence` - 20 edges
-6. `Why Try?` - 19 edges
-7. `When Colour Drains Out` - 17 edges
-8. `Chapter: A Pause, Not an End` - 16 edges
-9. `The Mask` - 16 edges
-10. `The Pessimists` - 16 edges
+1. `Chapter: The Burnout Society` - 24 edges
+2. `Chapter: Scarcity` - 21 edges
+3. `Chapter: The Feed` - 20 edges
+4. `Despair as a Social Fact (chapter)` - 19 edges
+5. `I Am Because We Are (chapter)` - 19 edges
+6. `Chapter: Men Don't Cry` - 19 edges
+7. `Chapter: Sleep That Doesn't Fix It` - 19 edges
+8. `Chapter: The Mask` - 19 edges
+9. `A Pause, Not an End (chapter)` - 18 edges
+10. `Faith and Doubt (chapter)` - 18 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Baumeister (1990) Suicide as escape from self` --conceptually_related_to--> `Baumeister et al. (1998) Ego depletion radish study`  [AMBIGUOUS]
-  pages/shelf.md → chapters/the-weight-of-choosing.md
-- `Norris - Acedia & Me (2008)` --conceptually_related_to--> `Chapter: Acedia`  [INFERRED]
-  pages/shelf.md → chapters/acedia.md
-- `Hawkins - Letting Go (2012)` --conceptually_related_to--> `Chapter: Letting Go`  [INFERRED]
-  pages/shelf.md → chapters/letting-go.md
-- `Phase 1 Is Open: Naming It` --references--> `Chapter: A Pause, Not an End`  [EXTRACTED]
-  posts/2026-12-05-phase-1-naming-it.md → chapters/a-pause-not-an-end.md
-- `Phase 3 Is Open: Why Exist at All?` --references--> `Chapter: Acedia`  [EXTRACTED]
-  posts/2026-12-05-phase-3-why-exist.md → chapters/acedia.md
+- `Hochschild, The Managed Heart (1983)` --semantically_similar_to--> `Emotional Labour With No Back Stage`  [INFERRED] [semantically similar]
+  pages/shelf.md → chapters/the-strong-one.md
+- `Baumeister, Suicide as Escape From Self (1990)` --semantically_similar_to--> `Rest for the Deeper Tired (a few hours off from the overhead)`  [INFERRED] [semantically similar]
+  pages/shelf.md → chapters/what-rest-actually-is.md
+- `Stay in your cell` --semantically_similar_to--> `Escape theory / escape from self (Baumeister 1990)`  [INFERRED] [semantically similar]
+  chapters/acedia.md → chapters/a-pause-not-an-end.md
+- `Why Scrolling Feels Like Rest (passive vs active use; guilty couch potato)` --conceptually_related_to--> `Ego Depletion (strength model of self-control)`  [AMBIGUOUS]
+  chapters/what-rest-actually-is.md → chapters/the-weight-of-choosing.md
+- `Rest for the Deeper Tired (a few hours off from the overhead)` --conceptually_related_to--> `Living vs Being Alive (activity vs overhead)`  [INFERRED]
+  chapters/what-rest-actually-is.md → posts/2026-12-05-phase-1-naming-it.md
 
 ## Hyperedges (group relationships)
-- **Phase 1 core distinctions (Field Notes summary)** — content_chapters_field_notes_one_living_vs_being_alive, content_chapters_five_kinds_of_tired_five_kinds, content_chapters_a_pause_not_an_end_wish_for_relief, content_chapters_the_body_keeps_the_bill_stressor_vs_stress, content_chapters_be_cool_not_weird_looking_glass_self, content_chapters_a_world_not_built_for_you_mismatch [EXTRACTED 1.00]
-- **Philosophical responses to being tired of existing (accept, revolt, meaning, rest)** — content_chapters_love_your_fate_amor_fati, content_chapters_love_your_fate_stoic_dichotomy_of_control, content_chapters_the_boulder_revolt, content_chapters_meaning_under_pressure_logotherapy, content_chapters_the_despair_of_being_a_self_self_resting, content_chapters_dukkha_dukkha [INFERRED 0.75]
-- **Ways of managing feelings: suppression, reappraisal, acting, surrender** — content_chapters_letting_go_reappraisal_vs_suppression, content_chapters_smiling_for_a_living_surface_vs_deep_acting, content_chapters_letting_go_surrender, content_chapters_letting_go_experiential_avoidance, content_chapters_letting_go_white_bear [INFERRED 0.85]
-- **Phase 2: The Machinery of Tired chapters** — content_chapters_when_colour_drains_out, content_chapters_the_loop, content_chapters_why_try, content_chapters_the_spoon_economy, content_chapters_the_weight_of_choosing, content_chapters_what_rest_actually_is [EXTRACTED 1.00]
-- **Ego depletion claim, critique and replacement** — content_chapters_the_weight_of_choosing_ego_depletion, content_chapters_the_weight_of_choosing_glucose_hypothesis, content_chapters_the_weight_of_choosing_publication_bias, content_chapters_the_weight_of_choosing_opportunity_cost_model, content_chapters_the_weight_of_choosing_decision_fatigue [INFERRED 0.85]
-- **Repetitive thought that drains energy** — content_chapters_the_loop_rumination, content_chapters_the_loop_worry, content_chapters_the_loop_perseverative_cognition_hypothesis, content_chapters_the_loop_thought_suppression, content_chapters_what_rest_actually_is_psychological_detachment [INFERRED 0.85]
+- **Acceptance without resignation across traditions** — content_chapters_love_your_fate_dichotomy_of_control, content_chapters_love_your_fate_amor_fati, content_chapters_love_your_fate_radical_acceptance_dbt, content_chapters_letting_go_acceptance_and_commitment_therapy, content_chapters_letting_go_surrender, content_chapters_dukkha_second_arrow [INFERRED 0.85]
+- **Belonging and loneliness research cluster** — content_chapters_be_cool_not_weird_need_to_belong, content_chapters_be_cool_not_weird_sociometer, content_chapters_be_cool_not_weird_cyberball_exclusion_pain, content_chapters_i_am_because_we_are_holt_lunstad_2010, content_chapters_lonely_together_holt_lunstad_2015, content_chapters_i_am_because_we_are_cacioppo_loneliness_as_hunger, content_chapters_despair_as_a_social_fact_joiner_thwarted_belonging [INFERRED 0.85]
+- **Mind reaching for relief from self-awareness** — content_chapters_a_pause_not_an_end_escape_from_self, content_chapters_a_pause_not_an_end_psychache, content_chapters_a_pause_not_an_end_cognitive_constriction, content_chapters_dukkha_tanha_craving, content_chapters_letting_go_experiential_avoidance [INFERRED 0.75]
+- **Philosophical responses to being tired of existing** — content_chapters_the_boulder_myth_of_sisyphus, content_chapters_the_despair_of_being_a_self_the_sickness_unto_death, content_chapters_meaning_under_pressure_mans_search_for_meaning, content_chapters_the_pessimists_world_as_will_and_representation [INFERRED 0.85]
+- **Costs of performing a self (masking, emotional labour, masculine control)** — content_chapters_the_mask_camouflaging_masking, content_chapters_smiling_for_a_living_surface_acting, content_chapters_men_dont_cry_self_reliance_norm, content_chapters_the_mask_front_stage_back_stage [INFERRED 0.75]
+- **Contested replication of the scarcity bandwidth tax** — content_chapters_scarcity_mani_2013_poverty_impedes_cognition, content_chapters_scarcity_wicherts_2013_comment, content_chapters_scarcity_carvalho_2016_payday, content_chapters_scarcity_odonnell_2021_empirical_audit, content_chapters_scarcity_shah_2023_reply [EXTRACTED 1.00]
+- **Four recovery ingredients (detachment, relaxation, mastery, control)** — content_chapters_what_rest_actually_is_recovery_experiences, content_chapters_what_rest_actually_is_psychological_detachment, content_chapters_what_rest_actually_is_relaxation, content_chapters_what_rest_actually_is_mastery, content_chapters_what_rest_actually_is_control [EXTRACTED 1.00]
+- **Ego depletion's rise and failed replication** — content_chapters_the_weight_of_choosing_ego_depletion, content_chapters_the_weight_of_choosing_radish_experiment, content_chapters_the_weight_of_choosing_glucose_hypothesis, content_chapters_the_weight_of_choosing_publication_bias, content_chapters_the_weight_of_choosing_multilab_replications [EXTRACTED 1.00]
+- **Phase 2: The Machinery of Tired chapters** — content_posts_2026_12_05_phase_2_machinery_phase_2_machinery_of_tired, content_chapters_when_colour_drains_out_when_colour_drains_out, content_chapters_why_try_why_try, content_chapters_the_spoon_economy_the_spoon_economy, content_chapters_the_weight_of_choosing_the_weight_of_choosing, content_chapters_what_rest_actually_is_what_rest_actually_is [EXTRACTED 1.00]
 
-## Communities (16 total, 0 thin omitted)
+## Communities (28 total, 5 thin omitted)
 
-### Community 0 - "Neurodivergence and Mismatch"
+### Community 0 - "Men, Silence and Help-Seeking"
+Cohesion: 0.07
+Nodes (34): Addis & Mahalik (2003) contexts of help seeking, Chapter: Men Don't Cry, Dazzi et al. (2014) asking about suicide does not increase ideation, Gender paradox in suicide (Canetto & Sakinofsky, 1998), Kenya High Court 2025 ruling decriminalising attempted suicide, Kenya Taskforce on Mental Health (2020), Martin, Neighbors & Griffith (2013) male depression symptoms, Masculine norms (+26 more)
+
+### Community 1 - "Meaning Under Pressure"
+Cohesion: 0.08
+Nodes (33): Chapter: Meaning Under Pressure, Versions of Survival (Langer, 1982), Man's Search for Meaning (Frankl, 1946), Meaning in Life Questionnaire (Steger et al., 2006), The Drowned and the Saved (Primo Levi, 1986), Pytell (2015) Viktor Frankl's Search for Meaning, Misattributed 'between stimulus and response' quote, Survivorship bias critique (+25 more)
+
+### Community 2 - "Relief, Escape and Psychache"
 Cohesion: 0.09
-Nodes (27): Chapter: A World Not Built for You, ADHD as Regulation Difficulty, Autistic Burnout (Raymaker et al. 2020), Double Empathy Problem (Milton 2012), Masking, Monotropism (Murray, Lesser & Lawson 2005), Neurodivergent / Neurotypical, Chapter: Field Notes One (Phase 1) (+19 more)
+Nodes (26): A Pause, Not an End (chapter), Asking about suicide does not induce ideation (Dazzi et al. 2014), Escape theory / escape from self (Baumeister 1990), Passive vs active suicidal ideation (Liu, Bettis & Burke 2020), Psychache (Shneidman 1993), Acceptance and Commitment Therapy (A-Tjak 2015; Ost 2014), Affect labelling (Lieberman et al. 2007), Venting increases aggression (Bushman 2002) (+18 more)
 
-### Community 1 - "Belonging and Being Seen"
+### Community 3 - "Neurodivergence and Mismatch"
+Cohesion: 0.08
+Nodes (23): A World Not Built for You (chapter), ADHD as regulation difficulty and compensation, Autistic burnout (Raymaker et al. 2020), Autistic peer-to-peer information transfer (Crompton et al. 2020), Double empathy problem (Milton 2012), Premature mortality in autism (Hirvikoski et al. 2016), Monotropism (Murray, Lesser & Lawson 2005), Neurodivergent / neurotypical / neurodiversity (+15 more)
+
+### Community 4 - "Belonging, Cool and Faith"
+Cohesion: 0.09
+Nodes (25): Asch conformity experiments (1956), Be Cool, Not Weird (chapter), Cyberball social exclusion fMRI (Eisenberger et al. 2003), Looking-glass self (Cooley 1902), Need to belong (Baumeister & Leary 1995), Sociometer theory (Leary et al. 1995), Faith and Doubt (chapter), Ghana prayer camps (Human Rights Watch 2012) (+17 more)
+
+### Community 5 - "Emotional Labour at Work"
 Cohesion: 0.10
-Nodes (26): Roy Baumeister, Chapter: Be Cool, Not Weird, Asch Conformity Experiments, Cyberball Social Exclusion Study (Eisenberger et al. 2003), Looking-Glass Self (Cooley 1902), Need to Belong (Baumeister & Leary 1995), Sociometer Theory (Leary), Chapter: I Am Because We Are (+18 more)
+Nodes (29): Arlie Russell Hochschild, Back stage at work, Chapter: Smiling for a Living, Cognitive reappraisal, Deep acting, Display rules (Rafaeli & Sutton, 1987), Emotional labour, Concept creep of 'emotional labour' (Beck, 2018) (+21 more)
 
-### Community 2 - "Masks and Performance"
+### Community 6 - "Sleep and Fatigue"
+Cohesion: 0.11
+Nodes (27): Baglioni et al. (2011) insomnia predicts depression, (Revenge) bedtime procrastination, Cognitive behavioural therapy for insomnia (CBT-I), Chapter: Sleep That Doesn't Fix It, DSM-5, Hypersomnia in depression, Institute of Medicine (2015) ME/CFS report, Kroese et al. (2014) bedtime procrastination (+19 more)
+
+### Community 7 - "Social Media and the Feed"
 Cohesion: 0.10
-Nodes (24): The Mask, Cassidy et al. (2018) Risk markers for suicidality in autistic adults, Goffman - The Presentation of Self in Everyday Life, Hochschild (1983) The Managed Heart, Hull et al. (2017) Social camouflaging in autistic adults, Price (2022) Unmasking Autism, Autistic Burnout, Raymaker et al. (2020) Defining autistic burnout (+16 more)
+Nodes (25): Shen, Barbera & Shapiro (2006), Allcott et al. (2020) Facebook deactivation experiment, Australia under-16 social media ban (2025), Braghieri, Levy & Makarin (2022) Facebook rollout natural experiment, Chapter: The Feed, Ghai et al. (2022) social media in the Global South, Great Rewiring of childhood, Odgers (2024) Nature review of The Anxious Generation (+17 more)
 
-### Community 3 - "Decision Fatigue and Replication"
-Cohesion: 0.13
-Nodes (26): The Weight of Choosing, Baumeister et al. (1998) Ego depletion radish study, Boksem & Tops (2008) Mental fatigue: costs and benefits, Carter et al. (2015) Meta-analytic tests of the depletion effect, Carter & McCullough (2014) Publication bias and ego depletion, Chernev et al. (2015) Choice overload meta-analysis, Choice Overload, Danziger, Levav & Avnaim-Pesso (2011) Parole decisions (+18 more)
+### Community 8 - "Camus and the Absurd"
+Cohesion: 0.11
+Nodes (25): Albert Camus, Chapter: The Boulder, Hour of consciousness (walk back down the hill), The Myth of Sisyphus (Camus, 1942), Philosophical suicide, Revolt, freedom and passion, Stanford Encyclopedia of Philosophy: Camus (Aronson), Sisyphus myth (+17 more)
 
-### Community 4 - "Relief, Escape and Psychache"
-Cohesion: 0.13
-Nodes (18): Chapter: A Pause, Not an End, Edwin Shneidman, Escape from Painful Self-Awareness (Baumeister 1990), Chapter: Dukkha, Dukkha, Four Noble Truths (Dhammacakkappavattana Sutta), Sankhara-dukkha (pain of conditioned existence), Second Arrow (Sallatha Sutta) (+10 more)
+### Community 9 - "Ubuntu and Loneliness"
+Cohesion: 0.12
+Nodes (22): Cacioppo: loneliness as hunger signal, Descartes 'I think, therefore I am', Eze critique of romanticised ubuntu (2010), Gyekye: moderate communitarianism (1997), Social relationships and mortality (Holt-Lunstad et al. 2010), I Am Because We Are (chapter), Mbiti: 'I am, because we are' (1969), Menkiti: personhood as achievement (1984) (+14 more)
 
-### Community 5 - "Rest and Recovery"
-Cohesion: 0.13
-Nodes (21): What Rest Actually Is, Albulescu et al. (2022) Micro-breaks meta-analysis, Attention Restoration Theory, de Bloom et al. (2009) Vacation effects meta-analysis, Effort-Recovery Model, Guilt Undermining Media Recovery, Hammond (2019) The Art of Rest, Hammond & Lewis (2016) The Rest Test (+13 more)
-
-### Community 6 - "Rumination and Worry"
-Cohesion: 0.21
-Nodes (10): The Loop, Borkovec et al. (2004) Avoidance theory of worry, Brosschot, Gerin & Thayer (2006), Lyubomirsky & Nolen-Hoeksema (1995), Nolen-Hoeksema (1991) Responses to depression, Nolen-Hoeksema, Wisco & Lyubomirsky (2008) Rethinking rumination, Nolen-Hoeksema & Morrow (1991) Loma Prieta earthquake study, Treynor, Gonzalez & Nolen-Hoeksema (2003) Rumination reconsidered (+2 more)
-
-### Community 7 - "Helplessness and Hope"
-Cohesion: 0.21
-Nodes (14): Why Try?, Abramson, Seligman & Teasdale (1978) Learned helplessness reformulation, Abramson, Metalsky & Alloy (1989) Hopelessness depression, Beck et al. (1985) Hopelessness and eventual suicide, Explanatory Style (internal/stable/global), Hiroto & Seligman (1975) Learned helplessness in man, Hopelessness as Suicide Risk, Klinger (1975) Disengagement from incentives (+6 more)
-
-### Community 8 - "How the Book Works"
+### Community 10 - "Acedia"
 Cohesion: 0.15
-Nodes (10): Chapter: Before We Start, Seven-Phase Book Structure, Three Labels (Evidence / Reading / Ask boxes), Questions Carried into Phases 2-7, About page, Sage Muchachos (author), Tired of Being (book), If You Need Help Now (help page) (+2 more)
+Nodes (20): Acedia (chapter), Acedia & Me (Kathleen Norris 2008), Acedia (lack of care), Antirrhetikos (Talking Back), Desert Fathers and Mothers, Eight thoughts (logismoi) -> seven deadly sins, Evagrius Ponticus, John Cassian, Institutes Book 10 (+12 more)
 
-### Community 9 - "Anhedonia and Pleasure"
-Cohesion: 0.26
-Nodes (11): When Colour Drains Out, Berridge & Kringelbach (2015) Pleasure systems in the brain, Berridge & Robinson (1998) Role of dopamine in reward, APA (2013) DSM-5, Ekers et al. (2014) Behavioural activation meta-analysis, SSRI Emotional Blunting, Price, Cole & Goodwin (2009) SSRI emotional side-effects, Ribot (1896) La psychologie des sentiments (+3 more)
+### Community 11 - "Scarcity and Money"
+Cohesion: 0.15
+Nodes (20): Bandwidth tax, Bateman, Duvendack & Loubere (2019) M-Pesa critique, Camerer et al. (2018) social science replication project, Carvalho, Meier & Wang (2016) payday study, Chamas (rotating savings groups), Chapter: Scarcity, Focus dividend, Haushofer & Shapiro (2016) GiveDirectly cash transfers in Kenya (+12 more)
 
-### Community 10 - "Pessimism"
-Cohesion: 0.28
-Nodes (10): The Pessimists, Cartwright (2010) Schopenhauer: A Biography, Emil Cioran, Cioran (1934) On the Heights of Despair, Cioran (1973) The Trouble with Being Born, Dienstag (2006) Pessimism: Philosophy, Ethic, Spirit, Norem (2001) The Positive Power of Negative Thinking, Norem & Cantor (1986) Defensive pessimism (+2 more)
+### Community 12 - "Stress and Burnout"
+Cohesion: 0.14
+Nodes (17): Allostatic load (McEwen, 1998), Chapter: The Body Keeps the Bill, Completing the stress cycle (stressor vs stress), Cynicism / depersonalisation, Why the bill arrives late (post-stress crash), Exhaustion, Maslach three-dimension burnout model, Maslach & Leiter (2016) Understanding the burnout experience (+9 more)
 
-### Community 11 - "Energy Budgets and Chronic Illness"
-Cohesion: 0.27
-Nodes (10): The Spoon Economy, Chronic Pain, Dahlhamer et al. (2018) Prevalence of chronic pain, Institute of Medicine (2015) Beyond ME/CFS, Jason et al. (2013) Energy envelope theory interventions, ME/CFS, Miserandino (2003) The Spoon Theory, NICE (2021) NG206 ME/CFS guideline (+2 more)
+### Community 13 - "Despair as a Social Fact"
+Cohesion: 0.21
+Nodes (15): Anomie, 2008 crisis and suicide in 54 countries (Chang et al. 2013), Deaths of despair (Case & Deaton), Decriminalisation of attempted suicide in Ghana (2023) and Kenya (2025), Despair as a Social Fact (chapter), Social Meanings of Suicide (Douglas 1967), Durkheim, Suicide (1897), Ecological fallacy (Selvin 1958) (+7 more)
 
-### Community 12 - "Acedia and Burnout"
-Cohesion: 0.33
-Nodes (8): Chapter: Acedia, Acedia (the noonday demon), Antirrhetikos (Talking Back), Eight Thoughts / Seven Deadly Sins, Evagrius Ponticus, Kathleen Norris, Acedia & Me (2008), Burnout, Three Dimensions (Maslach), Norris - Acedia & Me (2008)
+### Community 14 - "Rest, Spoons and Help"
+Cohesion: 0.21
+Nodes (11): Dahlhamer et al. (2018) Chronic Pain Prevalence, Spoon Log (field notes exercise), The Spoon Economy (chapter), Effort-Recovery Model (Meijman & Mulder, 1998), What Rest Actually Is (chapter), When Colour Drains Out (chapter), Crisis Lines (findahelpline, Kenya 1199, US 988, Samaritans 116 123), If You Need Help Now (help page) (+3 more)
 
-### Community 13 - "Meaning and Survival"
-Cohesion: 0.33
-Nodes (8): Chapter: Meaning Under Pressure, Lawrence Langer, Versions of Survival, Logotherapy, Primo Levi, The Drowned and the Saved, Survivorship Bias Critique, Three Sources of Meaning (deed, encounter, attitude), Viktor Frankl, Man's Search for Meaning, Frankl - Man's Search for Meaning (1946)
+### Community 15 - "Decision Fatigue and Replication"
+Cohesion: 0.20
+Nodes (10): Choice Overload (jam study; meta-analyses), Count Your Decisions (field notes), Decision Fatigue, Ego Depletion (strength model of self-control), Glucose as Willpower Fuel (Gailliot et al., 2007), Hungry Judges Study (Danziger et al., 2011) and critiques, Preregistered Multi-Lab Replications (Hagger 2016; Vohs 2021), Publication Bias (Carter & McCullough) (+2 more)
 
-### Community 14 - "Emotional Labour at Work"
-Cohesion: 0.32
-Nodes (8): Reappraisal vs. Expressive Suppression (Gross), Chapter: Smiling for a Living, Alicia Grandey, Display Rules (Rafaeli & Sutton 1987), Emotional Labour (Hochschild, The Managed Heart 1983), Feeling Rules, Surface Acting vs. Deep Acting, Phase 2 Is Open: The Machinery of Tired
-
-### Community 15 - "Acceptance and Amor Fati"
+### Community 16 - "How the Book Works"
 Cohesion: 0.36
-Nodes (7): Chapter: Love Your Fate, Amor Fati (Nietzsche, The Gay Science), Epictetus, The Heaviest Question (eternal recurrence), Friedrich Nietzsche, Radical Acceptance (Linehan DBT), Stoic Dichotomy of Control (Epictetus)
+Nodes (6): Before We Start (chapter), Papageno effect (Niederkrotenthaler et al. 2010), Sage Muchachos (author), Seven phases of the book, "I'm not tired of living. I'm tired of being alive.", WHO 2017 safe messaging guidance
+
+### Community 17 - "Anhedonia and Wanting"
+Cohesion: 0.25
+Nodes (8): Anhedonia, Effort Expenditure for Rewards Task (Treadway et al., 2009), SSRI Emotional Blunting (Price et al., 2009), Incentive Salience / Dopamine and Wanting, Opposite of Depression Is Vitality (Solomon, The Noonday Demon), Wanting/Liking Log (field notes), Wanting vs Liking (Berridge & Robinson), Maslach & Leiter Burnout Research
+
+### Community 18 - "Recovery Experiences"
+Cohesion: 0.29
+Nodes (5): Mastery (recovery experience), Psychological Detachment, Four Recovery Experiences (Sonnentag & Fritz, 2007), Relaxation (recovery experience), Baumeister, Suicide as Escape From Self (1990)
+
+### Community 19 - "Helplessness and Hopelessness"
+Cohesion: 0.33
+Nodes (6): Explanatory Style: Internal, Stable, Global (Abramson et al., 1978), Goal Disengagement (Wrosch; Klinger; Nesse), Hopelessness Predicts Suicide (Beck et al., 1985), Hopelessness Theory of Depression (Abramson, Metalsky & Alloy, 1989), Learned Helplessness (Seligman & Maier, 1967), Why Try? (chapter)
+
+### Community 20 - "Energy Budgets"
+Cohesion: 0.40
+Nodes (3): Christine Miserandino (But You Don't Look Sick), Energy Envelope Theory (Jason et al., 2013), Spoon Theory
+
+### Community 21 - "The Strong One"
+Cohesion: 0.40
+Nodes (4): Childhood Adultification (Burton, 2007), Eldest Daughter Syndrome (informal label), Daily Family Assistance Study (Telzer & Fuligni, 2009), Parentification (instrumental and emotional)
+
+### Community 22 - "Control and Hope"
+Cohesion: 0.40
+Nodes (5): Control (recovery experience), Behavioural Activation (Ekers et al., 2014), Hope Theory: Pathways and Agency (Snyder, 2002), Learned Helplessness at Fifty (Maier & Seligman, 2016): control is learned, passivity is default, 'That Worked' Evidence Log (field notes)
 
 ## Ambiguous Edges - Review These
-- `Baumeister et al. (1998) Ego depletion radish study` → `Baumeister (1990) Suicide as escape from self`  [AMBIGUOUS]
-  pages/shelf.md · relation: conceptually_related_to
+- `Ego Depletion (strength model of self-control)` → `Why Scrolling Feels Like Rest (passive vs active use; guilty couch potato)`  [AMBIGUOUS]
+  chapters/what-rest-actually-is.md · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **43 isolated node(s):** `Neurodivergent / Neurotypical`, `Double Empathy Problem (Milton 2012)`, `Monotropism (Murray, Lesser & Lawson 2005)`, `ADHD as Regulation Difficulty`, `Looking-Glass Self (Cooley 1902)` (+38 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 52 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **130 isolated node(s):** `Asking about suicide does not induce ideation (Dazzi et al. 2014)`, `Neurodivergent / neurotypical / neurodiversity`, `ADHD as regulation difficulty and compensation`, `Premature mortality in autism (Hirvikoski et al. 2016)`, `Desert Fathers and Mothers` (+125 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 152 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `The Sentence` connect `Neurodivergence and Mismatch` to `Belonging and Being Seen`, `Masks and Performance`, `Relief, Escape and Psychache`, `Rumination and Worry`, `How the Book Works`, `Anhedonia and Pleasure`, `Pessimism`, `Energy Budgets and Chronic Illness`?**
-  _High betweenness centrality (0.269) - this node is a cross-community bridge._
-- **Are the 3 inferred relationships involving `The Sentence` (e.g. with `Chapter: Field Notes One (Phase 1)` and `The Loop`) actually correct?**
-  _`The Sentence` has 3 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Neurodivergent / Neurotypical`, `Double Empathy Problem (Milton 2012)`, `Monotropism (Murray, Lesser & Lawson 2005)` to the rest of the system?**
-  _43 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Neurodivergence and Mismatch` be split into smaller, more focused modules?**
-  _Cohesion score 0.08571428571428572 - nodes in this community are weakly interconnected._
-- **Why does `Phase 2 Is Open: The Machinery of Tired` connect `Emotional Labour at Work` to `Neurodivergence and Mismatch`, `Decision Fatigue and Replication`, `Rest and Recovery`, `Rumination and Worry`, `Helplessness and Hope`, `Anhedonia and Pleasure`, `Energy Budgets and Chronic Illness`?**
-  _High betweenness centrality (0.210) - this node is a cross-community bridge._
-- **Should `Belonging and Being Seen` be split into smaller, more focused modules?**
-  _Cohesion score 0.09885057471264368 - nodes in this community are weakly interconnected._
+- **Why does `Chapter: The Burnout Society` connect `Meaning Under Pressure` to `Men, Silence and Help-Seeking`, `Social Media and the Feed`, `Ubuntu and Loneliness`, `Scarcity and Money`, `Stress and Burnout`, `Rest, Spoons and Help`?**
+  _High betweenness centrality (0.137) - this node is a cross-community bridge._
+- **What connects `Asking about suicide does not induce ideation (Dazzi et al. 2014)`, `Neurodivergent / neurotypical / neurodiversity`, `ADHD as regulation difficulty and compensation` to the rest of the system?**
+  _130 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Men, Silence and Help-Seeking` be split into smaller, more focused modules?**
+  _Cohesion score 0.07207207207207207 - nodes in this community are weakly interconnected._
+- **Why does `What Rest Actually Is (chapter)` connect `Rest, Spoons and Help` to `Meaning Under Pressure`, `Relief, Escape and Psychache`, `Neurodivergence and Mismatch`, `Sleep and Fatigue`, `Social Media and the Feed`, `Stress and Burnout`, `Recovery Experiences`, `Energy Budgets`?**
+  _High betweenness centrality (0.134) - this node is a cross-community bridge._
+- **Should `Meaning Under Pressure` be split into smaller, more focused modules?**
+  _Cohesion score 0.08412698412698413 - nodes in this community are weakly interconnected._
+- **Why does `Chapter: The Mask` connect `Emotional Labour at Work` to `Men, Silence and Help-Seeking`, `Relief, Escape and Psychache`, `Neurodivergence and Mismatch`, `Belonging, Cool and Faith`, `Ubuntu and Loneliness`, `Rest, Spoons and Help`?**
+  _High betweenness centrality (0.113) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
 
-- **What is the exact relationship between `Baumeister et al. (1998) Ego depletion radish study` and `Baumeister (1990) Suicide as escape from self`?**
+- **What is the exact relationship between `Ego Depletion (strength model of self-control)` and `Why Scrolling Feels Like Rest (passive vs active use; guilty couch potato)`?**
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
