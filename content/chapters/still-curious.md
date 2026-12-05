@@ -28,7 +28,7 @@ The book's first gift was vocabulary: a fog is easier to look at once it's split
 
 **Front stage and back stage.** Everyone performs. The trouble starts when the gap is huge, the hours are endless and there's no back stage. *([The Mask](/chapters/the-mask/))*
 
-**Mind and mismatch.** A lot of neurodivergent exhaustion comes from the fit between a different mind and a world built for another kind. Some of it is spent filtering noise and light, some on keeping track of time, and some on rereading a whole life after a late diagnosis. *([A World Not Built for You](/chapters/a-world-not-built-for-you/), [The Sensory World](/chapters/the-sensory-world/), [Time Blindness](/chapters/time-blindness/), [Late Diagnosis](/chapters/late-diagnosis/), [Misread](/chapters/misread/))*
+**Mind and mismatch.** A lot of neurodivergent exhaustion comes from the fit between a different mind and a world built for another kind. Some of it is spent filtering noise and light, some on keeping track of time, some on holding two minds that want opposite things, and some on rereading a whole life after a late diagnosis. *([A World Not Built for You](/chapters/a-world-not-built-for-you/), [The Sensory World](/chapters/the-sensory-world/), [Time Blindness](/chapters/time-blindness/), [Both at Once](/chapters/both-at-once/), [Late Diagnosis](/chapters/late-diagnosis/), [Misread](/chapters/misread/))*
 
 **Chapter and album.** The story you're in now isn't the whole story, even when the narrowing makes it feel that way, and a loop can turn one bad day into a verdict on who you are. *([The Loop](/chapters/the-loop/), [The Story of You](/chapters/the-story-of-you/))*
 

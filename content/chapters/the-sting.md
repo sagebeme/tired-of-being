@@ -129,7 +129,7 @@ There's no switch that turns rejection sensitivity off. But a few things seem to
 
 Rejection sensitivity is a well-researched idea: some people anxiously expect, readily perceive and strongly react to rejection, and it's linked to depression, anxiety and loneliness. Social pain is real and measurable, though it isn't simply the same as physical pain in the brain. "RSD" is a popular term for something many people with ADHD describe, but it isn't a formal diagnosis and research on it specifically is still very thin. What is well established is that emotion dysregulation is common in ADHD and that many people with ADHD grew up with a lot of rejection and criticism.
 
-After four chapters about what costs extra, the next asks what gives energy back. For many neurodivergent people, the answer is going deep into the thing they love. That's [Deep Interests as Rest](/chapters/deep-interests/).
+Autism and ADHD have mostly appeared in separate chapters so far. But many people have both, and the two can pull in opposite directions inside one mind. That's the next chapter, [Both at Once](/chapters/both-at-once/).
 
 ## Sources and further reading
 
