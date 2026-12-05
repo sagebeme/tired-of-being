@@ -95,3 +95,10 @@ Red and black are left out because they belong to veterans' awareness. The site 
 ## Contributing
 
 Corrections, sources, and your own answers to street questions are welcome. Open an issue or a pull request.
+
+## License
+
+- **The book** (everything in `content/`, and the knowledge graph in `graphify-out/`) is © Sage Muchachos under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), full text in [`LICENSE`](LICENSE). You can share and adapt it, including quoting it in videos, podcasts and classes, as long as you credit Sage Muchachos, don't use it commercially, and share what you make under the same license.
+- **The website code** (`scripts/`, `site/`, `test/`, `.github/`) is under the [MIT License](LICENSE-CODE).
+
+Studies and books cited in the chapters belong to their own authors; the book quotes them briefly and links to the sources.

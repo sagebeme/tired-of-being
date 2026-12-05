@@ -73,7 +73,7 @@ ${body}
 </main>
 <footer class="site-foot">
   <p class="foot-help">This book talks about exhaustion and suicide, never about methods. If you're struggling right now, <a href="/help/">find a helpline</a>. You don't need to be in crisis to call.</p>
-  <p>${esc(book.title)} by ${esc(book.author)} · free and open on <a href="${REPO}">GitHub</a> · <a href="/blog/feed.xml">RSS</a></p>
+  <p>${esc(book.title)} by ${esc(book.author)} · free and open on <a href="${REPO}">GitHub</a> · text under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a> · <a href="/blog/feed.xml">RSS</a></p>
 </footer>
 <script>
 // Light/dark switch: the reader's choice is saved; with no choice the device setting is used.

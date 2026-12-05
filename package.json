@@ -2,6 +2,7 @@
   "name": "tired-of-being",
   "version": "1.0.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Tired of Being: an open, evergreen book by Sage Muchachos, built as a static site.",
   "type": "module",
   "engines": {
