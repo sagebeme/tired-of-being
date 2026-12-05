@@ -1,0 +1,206 @@
+{
+  "title": "Tired of Being",
+  "subtitle": "Not tired of living. Tired of being alive. A curious field guide to why it feels like this.",
+  "author": "Sage Muchachos",
+  "started": "2026-12-05",
+  "phases": [
+    {
+      "n": 1,
+      "slug": "naming-it",
+      "title": "Naming It",
+      "question": "What are people actually saying when they say \"I'm not tired of living, I'm tired of being alive\"?",
+      "summary": "We start with the sentence itself. We take it apart word by word, sort the different kinds of tired, separate wanting a pause from wanting an end, and look at the two big costs nobody bills you for up front: trying to fit in, and wearing a mask to do it.",
+      "chapters": [
+        {
+          "slug": "before-we-start",
+          "title": "Before We Start",
+          "question": "Who is asking these questions, and why read a book that refuses to cheer you up?",
+          "street": "If you could ask the whole world one question about being human, what would it be?",
+          "summary": "How this book works, why it asks instead of preaches, the labels it uses (evidence vs. reading), and where Sage Muchachos is asking from: a 2019 EP about wanting to stop existing, and still being here in 2026.",
+          "pages": 6,
+          "status": "written",
+          "concepts": ["curiosity", "evidence vs interpretation", "safe messaging", "Sage Muchachos", "2019 EP"]
+        },
+        {
+          "slug": "the-sentence",
+          "title": "The Sentence",
+          "question": "How can someone not want to die and still be tired of being alive?",
+          "street": "Have you ever been tired in a way that sleep didn't touch?",
+          "summary": "Where the line comes from (neurodivergent corners of TikTok and Instagram), why it lands so hard, and what each half of it is doing. Living as an activity versus being alive as a condition.",
+          "pages": 7,
+          "status": "written",
+          "concepts": ["existential exhaustion", "neurodivergence", "language", "passive suicidal ideation", "relief"]
+        },
+        {
+          "slug": "five-kinds-of-tired",
+          "title": "Five Kinds of Tired",
+          "question": "Why does rest fix some tiredness and do nothing for the rest?",
+          "street": "Which tired are you today: body, feelings, senses, people, or existence?",
+          "summary": "Physical, emotional, sensory, social and existential tiredness: what each feels like, what science knows about it, and why the fifth one is the one the sentence is about.",
+          "pages": 7,
+          "status": "written",
+          "concepts": ["physical fatigue", "emotional exhaustion", "sensory overload", "social exhaustion", "existential exhaustion", "burnout"]
+        },
+        {
+          "slug": "a-pause-not-an-end",
+          "title": "A Pause, Not an End",
+          "question": "What is the difference between wanting to rest and wanting to die, and why does it matter so much?",
+          "street": "If life had a pause button, what would you do with the pause?",
+          "summary": "Passive versus active thoughts of death, what researchers mean by 'escape' and 'psychache', why passive thoughts still deserve to be taken seriously, and the moment a wish for rest needs a phone call.",
+          "pages": 8,
+          "status": "written",
+          "concepts": ["passive suicidal ideation", "relief", "escape from self", "psychache", "safety planning", "help-seeking"]
+        },
+        {
+          "slug": "the-body-keeps-the-bill",
+          "title": "The Body Keeps the Bill",
+          "question": "Why does a stressful life feel like it lives in your bones?",
+          "street": "Where in your body do you feel stress first?",
+          "summary": "Stress as a loan the body takes out against the future: the stress response, allostatic load, burnout as Maslach described it, and why 'just relax' is not advice your nervous system can take.",
+          "pages": 7,
+          "status": "written",
+          "concepts": ["stress response", "allostatic load", "burnout", "physical fatigue", "recovery"]
+        },
+        {
+          "slug": "be-cool-not-weird",
+          "title": "Be Cool, Not Weird",
+          "question": "Why do we need so badly to be seen a certain way?",
+          "street": "When did you first learn what 'weird' meant, and who taught you?",
+          "summary": "The need to belong, the brain's social alarm, the looking-glass self, Asch's lines, and why being 'cool' is mostly the work of being unremarkable in the right direction.",
+          "pages": 7,
+          "status": "written",
+          "concepts": ["belonging", "sociometer", "looking-glass self", "conformity", "social exhaustion", "masking"]
+        },
+        {
+          "slug": "the-mask",
+          "title": "The Mask",
+          "question": "What does it cost to perform a self all day?",
+          "street": "Who is the person you are when nobody is watching, and how often do they get to come out?",
+          "summary": "Goffman's front stage and back stage, emotional labour, and what research on camouflaging in autistic adults found about the price of passing as 'normal'.",
+          "pages": 7,
+          "status": "written",
+          "concepts": ["masking", "camouflaging", "presentation of self", "emotional labour", "autistic burnout", "identity"]
+        },
+        {
+          "slug": "a-world-not-built-for-you",
+          "title": "A World Not Built for You",
+          "question": "Why do so many ADHD and autistic people say this sentence?",
+          "street": "What's something ordinary that costs you more energy than it seems to cost other people?",
+          "summary": "Autistic burnout as autistic people describe it, the double empathy problem, monotropism, ADHD and the energy cost of a world built on other people's timing, and what the higher suicide-risk statistics are actually telling us.",
+          "pages": 8,
+          "status": "written",
+          "concepts": ["neurodivergence", "autistic burnout", "double empathy problem", "monotropism", "ADHD", "masking", "belonging"]
+        },
+        {
+          "slug": "field-notes-one",
+          "title": "Field Notes: Why Is It Like This?",
+          "question": "What have we learned, and what questions are we carrying into Phase 2?",
+          "street": "What's one thing about being human you've never heard anyone explain properly?",
+          "summary": "A pause at the end of Phase 1. What the evidence says so far, what is still interpretation, the open questions, and a set of prompts for your own notes or for a conversation on the street.",
+          "pages": 5,
+          "status": "written",
+          "concepts": ["curiosity", "evidence vs interpretation", "existential exhaustion", "belonging", "masking"]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "the-machinery-of-tired",
+      "title": "The Machinery of Tired",
+      "question": "What is going on inside a mind and body that has run out?",
+      "summary": "The psychology of exhaustion, part by part: sleep that doesn't restore, colour draining out of things, thought loops, giving up as a learned response, energy as a budget, and what recovery science actually knows.",
+      "chapters": [
+        {"slug": "sleep-that-doesnt-fix-it", "title": "Sleep That Doesn't Fix It", "question": "Why can you sleep nine hours and wake up tired?", "street": "When did you last wake up actually rested?", "summary": "Sleep quality versus quantity, depression and sleep, chronic fatigue, and the difference between being sleepy and being depleted.", "pages": 6, "status": "planned", "concepts": ["physical fatigue", "sleep", "depression", "recovery"]},
+        {"slug": "when-colour-drains-out", "title": "When Colour Drains Out", "question": "Why do things you used to love stop landing?", "street": "What used to light you up that doesn't anymore?", "summary": "Anhedonia, the difference between wanting and liking, and why depression is often less sadness than flatness.", "pages": 7, "status": "planned", "concepts": ["anhedonia", "depression", "existential exhaustion"]},
+        {"slug": "the-loop", "title": "The Loop", "question": "Why does the mind keep replaying what hurts?", "street": "What thought has been on repeat for you this week?", "summary": "Rumination as Nolen-Hoeksema described it, worry versus problem-solving, and how loops burn energy without moving anything.", "pages": 6, "status": "planned", "concepts": ["rumination", "emotional exhaustion", "depression"]},
+        {"slug": "why-try", "title": "Why Try?", "question": "How does a person learn to stop trying?", "street": "Is there something you stopped trying at because it never worked?", "summary": "Learned helplessness, what Seligman and Maier later revised about it, hope as a skill, and the difference between giving up and being worn down.", "pages": 7, "status": "planned", "concepts": ["learned helplessness", "hope", "depression"]},
+        {"slug": "the-spoon-economy", "title": "The Spoon Economy", "question": "What if energy is a budget, not a mood?", "street": "If you only had twelve units of energy today, what would you spend them on?", "summary": "Spoon theory from Christine Miserandino, chronic illness and pain, invisible disability, and the maths of a day.", "pages": 6, "status": "planned", "concepts": ["spoon theory", "chronic illness", "physical fatigue", "neurodivergence"]},
+        {"slug": "the-weight-of-choosing", "title": "The Weight of Choosing", "question": "Why does deciding feel so tiring?", "street": "What's a small decision that wears you out?", "summary": "Decision fatigue, the 'ego depletion' studies and their failed replications, and what is left standing when the evidence is checked honestly.", "pages": 6, "status": "planned", "concepts": ["decision fatigue", "ego depletion", "replication crisis", "evidence vs interpretation"]},
+        {"slug": "smiling-for-a-living", "title": "Smiling for a Living", "question": "What does it cost to manage your feelings for money?", "street": "Do you have to act happy at work? What does it take out of you?", "summary": "Hochschild's emotional labour, surface and deep acting, service work, and the face you wear on shift.", "pages": 7, "status": "planned", "concepts": ["emotional labour", "masking", "burnout", "emotional exhaustion"]},
+        {"slug": "what-rest-actually-is", "title": "What Rest Actually Is", "question": "If sleep isn't the whole answer, what is rest?", "street": "What actually recharges you, honestly?", "summary": "Recovery research: psychological detachment, mastery, control and relaxation, and why scrolling feels like rest but often isn't.", "pages": 7, "status": "planned", "concepts": ["recovery", "rest", "psychological detachment", "burnout"]}
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "why-exist-at-all",
+      "title": "Why Exist at All?",
+      "question": "What have the deepest thinkers said to a person who is tired of existing?",
+      "summary": "Philosophy that takes the tiredness seriously instead of rushing past it: Camus, Kierkegaard, Frankl, the pessimists, Buddhist thought, Ubuntu, the Stoics and Nietzsche, and the desert monks who named 'acedia' sixteen centuries ago.",
+      "chapters": [
+        {"slug": "the-boulder", "title": "The Boulder", "question": "If life is absurd, why keep pushing?", "street": "What's your boulder, the thing you push every day?", "summary": "Camus's The Myth of Sisyphus, the absurd, and his famous claim that we must imagine Sisyphus happy, read as a question rather than a slogan.", "pages": 7, "status": "planned", "concepts": ["absurdism", "Camus", "meaning", "existential exhaustion"]},
+        {"slug": "the-despair-of-being-a-self", "title": "The Despair of Being a Self", "question": "Can you be tired of being yourself specifically?", "street": "Have you ever wanted to be someone else for a day? Who, and why?", "summary": "Kierkegaard's The Sickness Unto Death: despair as a wrong relationship to the self, not a mood. Surprisingly close to the sentence.", "pages": 7, "status": "planned", "concepts": ["despair", "Kierkegaard", "identity", "existential exhaustion"]},
+        {"slug": "meaning-under-pressure", "title": "Meaning Under Pressure", "question": "Do people survive on meaning, or is that a story survivors tell?", "street": "What's one reason you get up that nobody else knows?", "summary": "Frankl's Man's Search for Meaning, logotherapy, and the honest critiques of using meaning as an instruction.", "pages": 7, "status": "planned", "concepts": ["meaning", "Frankl", "suffering", "hope"]},
+        {"slug": "the-pessimists", "title": "The Pessimists", "question": "What if the pessimists are partly right?", "street": "Do you think life is mostly good, mostly hard, or something else?", "summary": "Schopenhauer and Cioran, read with care: why their honesty comforts some people, and where they stop being useful.", "pages": 6, "status": "planned", "concepts": ["pessimism", "Schopenhauer", "suffering", "meaning"]},
+        {"slug": "dukkha", "title": "Dukkha", "question": "What if dissatisfaction is built into being alive?", "street": "What do you keep reaching for that never quite satisfies?", "summary": "The Buddhist idea of dukkha, craving and clinging, and why naming suffering as normal can lighten it.", "pages": 6, "status": "planned", "concepts": ["dukkha", "Buddhism", "suffering", "craving"]},
+        {"slug": "i-am-because-we-are", "title": "I Am Because We Are", "question": "What if exhaustion is partly a loneliness problem?", "street": "Who makes you feel like you belong without trying?", "summary": "Ubuntu, John Mbiti's 'I am, because we are; and since we are, therefore I am', and personhood as something made between people.", "pages": 7, "status": "planned", "concepts": ["Ubuntu", "belonging", "community", "loneliness"]},
+        {"slug": "love-your-fate", "title": "Love Your Fate?", "question": "Is it possible, or even fair, to ask a suffering person to accept their life?", "street": "Is there something in your life you've made peace with? How?", "summary": "The Stoics on control, Nietzsche's amor fati, and the line between acceptance and resignation.", "pages": 6, "status": "planned", "concepts": ["Stoicism", "Nietzsche", "acceptance", "meaning"]},
+        {"slug": "acedia", "title": "Acedia: The Noonday Demon", "question": "Did people feel this sixteen centuries ago?", "street": "What does boredom feel like when it's heavier than boredom?", "summary": "Evagrius and the desert monks' 'noonday demon', Kathleen Norris's Acedia & Me, and what an ancient word says about modern burnout.", "pages": 6, "status": "planned", "concepts": ["acedia", "burnout", "existential exhaustion", "history"]}
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "the-world-is-heavy",
+      "title": "The World Is Heavy",
+      "question": "How much of this tiredness is made by the world we live in?",
+      "summary": "The sociology of suffering: how money, work culture, family roles, gender, phones, loneliness and faith shape who gets tired, and why 'it's all in your head' is only half a sentence.",
+      "chapters": [
+        {"slug": "despair-as-a-social-fact", "title": "Despair as a Social Fact", "question": "Can a society make its people despair?", "street": "Does where you live make life feel heavier or lighter?", "summary": "Durkheim's Suicide (1897): why rates differ between groups, social integration and regulation, and what still holds a century later.", "pages": 7, "status": "planned", "concepts": ["Durkheim", "social integration", "belonging", "sociology"]},
+        {"slug": "the-burnout-society", "title": "The Burnout Society", "question": "Are we exhausting ourselves because we are free?", "street": "Who is your boss when nobody is your boss?", "summary": "Byung-Chul Han's achievement-subject who exploits themselves, hustle culture, and The Good Enough Job's question of what work is for.", "pages": 7, "status": "planned", "concepts": ["burnout", "Byung-Chul Han", "hustle culture", "work"]},
+        {"slug": "scarcity", "title": "Scarcity", "question": "What does not having enough do to a mind?", "street": "How does money stress show up in your day?", "summary": "Mullainathan and Shafir's Scarcity: the 'bandwidth tax' of poverty, and why tiredness is not evenly shared.", "pages": 6, "status": "planned", "concepts": ["scarcity", "poverty", "decision fatigue", "stress response"]},
+        {"slug": "the-strong-one", "title": "The Strong One", "question": "What happens to the person everyone leans on?", "street": "Who's the strong one in your family? Who checks on them?", "summary": "Family roles, 'black tax' and family obligation, eldest children, and the exhaustion of never being allowed to fall.", "pages": 7, "status": "planned", "concepts": ["family", "obligation", "emotional labour", "masking"]},
+        {"slug": "men-dont-cry", "title": "Men Don't Cry", "question": "Why do so many men suffer in silence?", "street": "When was the last time you saw a man you know cry?", "summary": "Masculinity norms, help-seeking gaps, and why the suicide statistics differ so sharply between men and women.", "pages": 7, "status": "planned", "concepts": ["masculinity", "help-seeking", "masking", "loneliness"]},
+        {"slug": "the-feed", "title": "The Feed", "question": "Is the phone making us tired, or showing us we already were?", "street": "How do you feel after an hour of scrolling, honestly?", "summary": "Social comparison, Haidt's The Anxious Generation and the researchers who dispute it, and where the sentence itself went viral.", "pages": 6, "status": "planned", "concepts": ["social media", "social comparison", "Haidt", "evidence vs interpretation"]},
+        {"slug": "lonely-together", "title": "Lonely Together", "question": "How can we be so connected and so alone?", "street": "Who would you call at 3am?", "summary": "Loneliness research, including Holt-Lunstad's work on social relationships and mortality, and Hari's Lost Connections.", "pages": 6, "status": "planned", "concepts": ["loneliness", "belonging", "community", "Lost Connections"]},
+        {"slug": "faith-and-doubt", "title": "Faith and Doubt", "question": "Is faith a rest or another place to perform?", "street": "Has faith ever carried you, or weighed on you?", "summary": "Religion as community and meaning, religion as pressure and judgement, and the honest middle where many people live.", "pages": 6, "status": "planned", "concepts": ["faith", "community", "meaning", "masking"]}
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "different-minds",
+      "title": "Different Minds",
+      "question": "What is it like to be tired in a mind the world wasn't designed for?",
+      "summary": "Neurodivergence and identity in depth: late diagnosis, the sensory world, ADHD time, rejection sensitivity, the joy of deep interests, being misread, and who you are after the mask comes off.",
+      "chapters": [
+        {"slug": "late-diagnosis", "title": "Late Diagnosis", "question": "What changes when you find out at 25, 35 or 50 why life felt so hard?", "street": "Is there something about yourself you only understood as an adult?", "summary": "Relief, grief and anger after a late ADHD or autism diagnosis, and rereading your own history.", "pages": 7, "status": "planned", "concepts": ["late diagnosis", "neurodivergence", "identity", "ADHD"]},
+        {"slug": "the-sensory-world", "title": "The Sensory World", "question": "What if the world is simply too loud?", "street": "What sound, light or texture drains you fastest?", "summary": "Sensory processing differences, overload and shutdown, and the invisible energy spent filtering.", "pages": 6, "status": "planned", "concepts": ["sensory overload", "neurodivergence", "autistic burnout"]},
+        {"slug": "time-blindness", "title": "Time Blindness", "question": "Why does an ADHD day cost more?", "street": "Are you always early, always late, or always panicking?", "summary": "Executive function, time perception in ADHD, shame cycles, and the tiredness of constant self-correction.", "pages": 6, "status": "planned", "concepts": ["ADHD", "executive function", "shame", "masking"]},
+        {"slug": "the-sting", "title": "The Sting", "question": "Why does rejection hit some people like a physical blow?", "street": "What's a small rejection that stuck with you way longer than it should have?", "summary": "Rejection sensitivity, what is and isn't established about 'RSD', and social pain research.", "pages": 6, "status": "planned", "concepts": ["rejection sensitivity", "ADHD", "belonging", "social pain"]},
+        {"slug": "deep-interests", "title": "Deep Interests as Rest", "question": "What if obsession is how some people recharge?", "street": "What could you talk about for three hours without getting tired?", "summary": "Monotropism, flow, special interests, and why being allowed to go deep is restorative.", "pages": 6, "status": "planned", "concepts": ["monotropism", "flow", "recovery", "neurodivergence"]},
+        {"slug": "misread", "title": "Misread", "question": "Whose job is it to understand whom?", "street": "When did someone completely misread you? What did they get wrong?", "summary": "Milton's double empathy problem in depth, communication across neurotypes, and the exhaustion of always translating.", "pages": 7, "status": "planned", "concepts": ["double empathy problem", "neurodivergence", "belonging", "social exhaustion"]},
+        {"slug": "after-the-mask", "title": "After the Mask", "question": "Who are you when you stop performing?", "street": "If you stopped caring what people thought for a week, what would change first?", "summary": "Unmasking as Devon Price describes it, its risks, its relief, and building a self that costs less to run.", "pages": 7, "status": "planned", "concepts": ["masking", "identity", "unmasking", "neurodivergence"]}
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "wanting-it-to-stop",
+      "title": "Wanting It to Stop",
+      "question": "What is the wish for relief really asking for, and what answers it?",
+      "summary": "The hardest phase, written with care and with safe-messaging rules: why minds reach for escape, the theories that explain it, the quiet chronic version, what actually helps, how to ask someone directly, and stories from the other side of the storm.",
+      "chapters": [
+        {"slug": "escape-from-self", "title": "Escape from Self", "question": "Is the wish to disappear really a wish to escape being aware?", "street": "When do you most want to switch your brain off?", "summary": "Baumeister's 1990 escape theory: high standards, falling short, painful self-awareness, and the narrowing that follows.", "pages": 7, "status": "planned", "concepts": ["escape from self", "self-awareness", "passive suicidal ideation", "relief"]},
+        {"slug": "psychache", "title": "Psychache", "question": "Is there a pain that isn't physical but hurts like it?", "street": "How would you describe emotional pain to someone who's never felt it?", "summary": "Edwin Shneidman's idea of unbearable psychological pain and why he placed it at the centre of suicide research.", "pages": 6, "status": "planned", "concepts": ["psychache", "Shneidman", "emotional exhaustion", "relief"]},
+        {"slug": "burden-and-belonging", "title": "Burden and Belonging", "question": "Why does feeling like a burden weigh so much?", "street": "Have you ever felt like you were too much for the people around you?", "summary": "Joiner's interpersonal theory: thwarted belonging and perceived burdensomeness, and why both are often mistaken beliefs.", "pages": 7, "status": "planned", "concepts": ["perceived burdensomeness", "thwarted belonging", "belonging", "Joiner"]},
+        {"slug": "the-quiet-version", "title": "The Quiet Version", "question": "What do you do with thoughts of death that just hang around?", "street": "Is it normal to think about not existing? Who told you?", "summary": "Chronic passive ideation, what clinicians and writers like Stacey Freedenthal say about it, and why it deserves care, not panic or dismissal.", "pages": 7, "status": "planned", "concepts": ["passive suicidal ideation", "help-seeking", "safety planning"]},
+        {"slug": "what-actually-helps", "title": "What Actually Helps", "question": "What does research say helps people through the worst nights?", "street": "What got you through your worst day?", "summary": "Safety planning (Stanley and Brown), crisis lines, making the environment safer, therapy approaches with evidence, and connection.", "pages": 7, "status": "planned", "concepts": ["safety planning", "help-seeking", "recovery", "belonging"]},
+        {"slug": "asking-directly", "title": "Asking Directly", "question": "Does asking someone about suicide put the idea in their head?", "street": "Would you know what to say if a friend told you they were tired of being alive?", "summary": "The evidence that asking does not increase risk, what to say and not say, and how to stay with someone.", "pages": 6, "status": "planned", "concepts": ["help-seeking", "talking", "belonging", "safe messaging"]},
+        {"slug": "after-the-storm", "title": "After the Storm", "question": "What do people who came through it say changed?", "street": "What would you tell the version of you from your hardest year?", "summary": "Recovery stories, the 'Papageno effect' research on stories of coping, and why 'it got different' is often truer than 'it got better'.", "pages": 7, "status": "planned", "concepts": ["recovery", "Papageno effect", "storytelling", "hope"]}
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "stories-we-tell",
+      "title": "Stories We Tell",
+      "question": "How do people turn the heaviest feelings into something that can be shared?",
+      "summary": "Storytelling and art: narrative identity, why sad songs help, Sage's 2019 EP revisited, answers collected on the street, writing your own field notes, and how to hold these conversations out loud.",
+      "chapters": [
+        {"slug": "the-story-of-you", "title": "The Story of You", "question": "Are we the stories we tell about ourselves?", "street": "If your life were an album, what would this chapter be called?", "summary": "Dan McAdams's narrative identity, redemption and contamination stories, and editing a life story without lying.", "pages": 7, "status": "planned", "concepts": ["narrative identity", "storytelling", "identity", "meaning"]},
+        {"slug": "why-sad-songs-help", "title": "Why Sad Songs Help", "question": "Why do we play sad music when we're already sad?", "street": "What song do you play when you're low?", "summary": "The 'paradox' of enjoying sad music, research on comfort and being understood, and music as company.", "pages": 6, "status": "planned", "concepts": ["music", "sad music paradox", "storytelling", "belonging"]},
+        {"slug": "the-2019-ep", "title": "The 2019 EP", "question": "What does the person you were sound like to the person you are?", "street": "Is there something you made years ago you can't listen to anymore?", "summary": "Sage Muchachos goes back to the EP made in 2019 about wanting to stop existing, track by track, from 2026.", "pages": 7, "status": "planned", "concepts": ["Sage Muchachos", "2019 EP", "music", "recovery", "storytelling"]},
+        {"slug": "voices-from-the-street", "title": "Voices from the Street", "question": "What do strangers say when you ask them the real questions?", "street": "What do you think most people are secretly tired of?", "summary": "Answers collected from conversations, interviews and readers, grouped by theme and read alongside the research.", "pages": 7, "status": "planned", "concepts": ["street questions", "storytelling", "belonging", "curiosity"]},
+        {"slug": "your-own-field-notes", "title": "Your Own Field Notes", "question": "Can writing it down actually change anything?", "street": "Have you ever written something down that you couldn't say out loud?", "summary": "Pennebaker's expressive writing research, journaling prompts drawn from every phase, and how to write without spiralling.", "pages": 6, "status": "planned", "concepts": ["expressive writing", "storytelling", "rumination", "recovery"]},
+        {"slug": "the-conversation-table", "title": "The Conversation Table", "question": "How do you talk about this out loud, on a podcast or a street corner, without harm?", "street": "What's a conversation you wish people had more often?", "summary": "A practical guide for creators: street-question formats, follow-ups, safe-messaging rules, and handling a guest or commenter who is in danger.", "pages": 6, "status": "planned", "concepts": ["street questions", "safe messaging", "talking", "storytelling"]},
+        {"slug": "still-curious", "title": "Still Curious", "question": "What do we know now that we didn't on page one, and what are we still asking?", "street": "What question are you still carrying?", "summary": "Not a happy ending: an honest summary of the evidence, the readings, and the questions that stay open.", "pages": 6, "status": "planned", "concepts": ["curiosity", "evidence vs interpretation", "meaning", "existential exhaustion"]}
+      ]
+    }
+  ]
+}
