@@ -22,9 +22,9 @@ An open, evergreen book by **Sage Muchachos**: a curious field guide to why that
 
 55 chapters, planned at about 362 pages. The full map, with every chapter's question and summary, is in [`content/book.json`](content/book.json).
 
-**Progress:** Phases 1 to 4 are written: 34 of 55 chapters, about 246 of the planned pages. Phases 5 to 7 are mapped but not written yet. The site's home page shows the same count as a "battery" bar.
+**Progress:** 53 of 55 chapters are written, across all seven phases (about 410 pages; chapters ran longer than the 362 planned). Two Phase 7 chapters are still to come because only the author can write them: *The 2019 EP* (a track-by-track return to music made in 2019) and *Voices from the Street* (real answers to the street questions). The site's home page shows progress as a "battery" bar.
 
-Chapters written by helper agents (Phases 2 to 4) were fact-checked before publishing: every named study, date and quote was checked against its source, and wrong ones were fixed or cut.
+Chapters written by helper agents (Phases 2 to 7) were fact-checked before publishing: every named study, date and quote was checked against its source, and wrong ones were fixed or cut.
 
 ## What's in the repo
 
