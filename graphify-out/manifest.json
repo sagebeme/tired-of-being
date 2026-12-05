@@ -1,9 +1,9 @@
 {
   "content/book.json": {
-    "mtime": 1796477670.4264324,
-    "seen": 1796478194.2638044,
-    "ast_hash": "a7ced70f407d9891edce8b6ab7993484",
-    "semantic_hash": "a7ced70f407d9891edce8b6ab7993484"
+    "mtime": 1796479616.4311929,
+    "seen": 1796479904.0955882,
+    "ast_hash": "f63966a49265720519514777a9d756ef",
+    "semantic_hash": "f63966a49265720519514777a9d756ef"
   },
   "content/chapters/a-pause-not-an-end.md": {
     "mtime": 1796458228.2563832,
@@ -312,10 +312,10 @@
     "semantic_hash": "2ef8c1ad363229c0ea33fd2b4a002f5e"
   },
   "content/chapters/still-curious.md": {
-    "mtime": 1796477530.6734602,
-    "seen": 1796478194.2638044,
-    "ast_hash": "67cf6c7368fd8d261f8ef3e92c8662a9",
-    "semantic_hash": "67cf6c7368fd8d261f8ef3e92c8662a9"
+    "mtime": 1796479656.1084518,
+    "seen": 1796479904.0955882,
+    "ast_hash": "7ee33611c1faa339723db4bf34e907af",
+    "semantic_hash": "7ee33611c1faa339723db4bf34e907af"
   },
   "content/chapters/the-conversation-table.md": {
     "mtime": 1796476726.9171486,
@@ -336,10 +336,10 @@
     "semantic_hash": "d12e3fb09c5475b1e3590cdf7c509a19"
   },
   "content/chapters/the-sting.md": {
-    "mtime": 1796477375.7581573,
-    "seen": 1796478194.2638044,
-    "ast_hash": "d0bb293a12b262eb7de01f11934e21ea",
-    "semantic_hash": "d0bb293a12b262eb7de01f11934e21ea"
+    "mtime": 1796478827.4018118,
+    "seen": 1796479904.0955882,
+    "ast_hash": "ff93469a7b56de212563f427e9fe8848",
+    "semantic_hash": "ff93469a7b56de212563f427e9fe8848"
   },
   "content/chapters/the-story-of-you.md": {
     "mtime": 1796475989.2942226,
@@ -372,10 +372,10 @@
     "semantic_hash": "3d317b954045758559270dec34378337"
   },
   "content/posts/2026-12-05-phase-5-different-minds.md": {
-    "mtime": 1796477543.4632561,
-    "seen": 1796478194.2638044,
-    "ast_hash": "44142ce391b05e79031165f1b8919402",
-    "semantic_hash": "44142ce391b05e79031165f1b8919402"
+    "mtime": 1796478827.8061538,
+    "seen": 1796479904.0955882,
+    "ast_hash": "20ab5f405350da5bcac9a6622281d446",
+    "semantic_hash": "20ab5f405350da5bcac9a6622281d446"
   },
   "content/posts/2026-12-05-phase-6-wanting-it-to-stop.md": {
     "mtime": 1796477146.0501003,
@@ -388,5 +388,11 @@
     "seen": 1796478194.2638044,
     "ast_hash": "15277c3e7a8096e0ab125156d509f90f",
     "semantic_hash": "15277c3e7a8096e0ab125156d509f90f"
+  },
+  "content/chapters/both-at-once.md": {
+    "mtime": 1796479615.918686,
+    "seen": 1796479904.0955882,
+    "ast_hash": "749d7e9b565e41c34632dfb933e25daf",
+    "semantic_hash": "749d7e9b565e41c34632dfb933e25daf"
   }
 }
