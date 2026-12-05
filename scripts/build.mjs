@@ -40,6 +40,9 @@ const writtenPages = Math.round(written.reduce((s, c) => s + c.words, 0) / WORDS
 const percent = Math.min(100, Math.round((writtenPages / plannedPages) * 100));
 
 // ---- Layout -------------------------------------------------------------
+// Awareness ribbon: teal and purple halves (prevention, support, remembrance, healing).
+const RIBBON = `<svg viewBox="0 0 24 32" aria-hidden="true" focusable="false"><path d="M4 30 L12 15 C5 8 6 2 12 2" fill="none" stroke="var(--teal)" stroke-width="3.6" stroke-linecap="round"/><path d="M12 2 C18 2 19 8 12 15 L20 30" fill="none" stroke="var(--purple)" stroke-width="3.6" stroke-linecap="round"/></svg>`;
+
 const NAV = [['/', 'Book'], ['/blog/', 'Blog'], ['/questions/', 'Street Questions'], ['/ideas/', 'Ideas'],
   ['/graph/', 'Graph'], ['/shelf/', 'Shelf'], ['/about/', 'About']];
 
@@ -61,7 +64,7 @@ function layout({ title, path, body, description = book.subtitle }) {
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
-  <a class="brand" href="/">Tired <em>of</em> Being</a>
+  <a class="brand" href="/">${RIBBON}<span>Tired <em>of</em> Being</span></a>
   <nav aria-label="Main">${nav}<a class="nav-help" href="/help/">Need help now?</a></nav>
 </header>
 <main id="main">
@@ -136,6 +139,15 @@ layout({
     <aside class="box box-reading"><p class="box-label">Reading</p><p>Interpretation. A way of seeing it. Argue with it.</p></aside>
     <aside class="box box-ask"><p class="box-label">Ask</p><p>Street questions for strangers, friends, podcast guests, or yourself.</p></aside>
   </div>
+</section>
+<section class="colours">
+  <h2>Why these colours</h2>
+  <p>This site is dressed in the colours people use for suicide awareness. They aren't decoration. Each one has a job.</p>
+  <ul class="swatches">
+    <li><span class="swatch swatch-tp" aria-hidden="true"></span><div><h3>Teal and purple</h3><p>Prevention, support, remembrance and healing for everyone affected by suicide. They carry the book's voice: evidence in teal, reflection in purple.</p></div></li>
+    <li><span class="swatch swatch-yo" aria-hidden="true"></span><div><h3>Yellow, edged with orange</h3><p>Reaching out. Used for suicide prevention campaigns and World Suicide Prevention Day. Here it marks only one thing: <a href="/help/">where to get help</a>.</p></div></li>
+    <li><span class="swatch swatch-ribbon" aria-hidden="true">${RIBBON}</span><div><h3>The ribbon</h3><p>Half teal, half purple: the people we're trying to keep here, and the people we remember.</p></div></li>
+  </ul>
 </section>` });
 
 for (const p of book.phases) {
