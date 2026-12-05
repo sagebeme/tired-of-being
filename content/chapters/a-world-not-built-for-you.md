@@ -34,7 +34,7 @@ For decades, the standard story was that autistic people lack empathy or "theory
 In 2012 the autistic sociologist Damian Milton proposed something different.
 
 > [!EVIDENCE]
-> Milton's **double empathy problem** (2012) argues that misunderstanding between autistic and non-autistic people runs *both ways*. Non-autistic people struggle to read autistic people just as much as the reverse; it's a mismatch between two different ways of communicating, not a one-sided deficit. Later experiments support this. In a 2020 study, Catherine Crompton and colleagues had information passed along chains of people. Chains of all-autistic people passed information as effectively as all non-autistic chains. Mixed chains did worse, and autistic people in the all-autistic chains reported better rapport.
+> Milton's **double empathy problem** (2012) argues that misunderstanding between autistic and non-autistic people runs *both ways*. Non-autistic people struggle to read autistic people just as much as the reverse; it's a mismatch between two different ways of communicating, not a one-sided deficit. Later experiments support this. In a 2020 study, Catherine Crompton and colleagues had information passed along chains of people. Chains of all-autistic people passed information as effectively as all non-autistic chains. Mixed chains did worse, and autistic people in the all-autistic chains reported better rapport. A larger 2025 replication found autistic chains passed information as well as non-autistic ones again, but this time mixed chains did no worse, so the "mixed chains break down" part is now uncertain (more in [Misread](/chapters/misread/)).
 
 Think about what that means for daily life. If misunderstanding is mutual, but only one side is expected to fix it, then autistic people carry the *whole* cost of translation. Every conversation, every workplace, every classroom. They do the double work, and get blamed when it fails anyway.
 
@@ -92,6 +92,7 @@ Neurodivergent people feel the overhead of being alive more sharply. They pay mo
 ## Sources and further reading
 
 - Crompton, C. J., et al. (2020). Autistic peer-to-peer information transfer is highly effective. *Autism*, 24(7), 1704–1712.
+- Crompton, C. J., et al. (2025). Information transfer within and between autistic and non-autistic people: a registered report. *Nature Human Behaviour*, 9(7).
 - Hirvikoski, T., et al. (2016). Premature mortality in autism spectrum disorder. *British Journal of Psychiatry*, 208(3), 232–238.
 - Milton, D. E. M. (2012). On the ontological status of autism: the "double empathy problem." *Disability & Society*, 27(6), 883–887.
 - Murray, D., Lesser, M., & Lawson, W. (2005). Attention, monotropism and the diagnostic criteria for autism. *Autism*, 9(2), 139–156.

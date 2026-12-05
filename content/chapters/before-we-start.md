@@ -88,7 +88,7 @@ Whichever way you read it, one rule matters: **nobody has to share more than the
 
 **It won't romanticise suffering.** Exhaustion is not beautiful and wanting to disappear is not deep. Both are worth understanding, which is a different thing.
 
-**It won't describe ways to die.** Not once, not even in passing. This is a firm rule, and the reason is evidence, not squeamishness. Research on how media covers suicide has found that detailed descriptions of methods are linked to more deaths, and that stories of people *coping* with suicidal crises are linked to fewer (Niederkrotenthaler et al., 2010). That second finding has a name, the Papageno effect, and we'll come back to it in Phase 6.
+**It won't describe ways to die.** Not once, not even in passing. This is a firm rule, and the reason is evidence, not squeamishness. Research on how media covers suicide has found that some kinds of coverage, such as reporting the same death over and over, are linked to more deaths, and that stories of people *coping* with suicidal crises are linked to fewer (Niederkrotenthaler et al., 2010). Detailed descriptions of methods are among the first things safe-messaging guidance tells writers to leave out (World Health Organization, 2017). That second finding has a name, the Papageno effect, and we'll come back to it in Phase 6.
 
 **It won't pretend to be therapy.** I'm an artist with a lot of questions and a pile of research. If you're struggling, a book is a companion, not a treatment. The help page is linked at the bottom of every chapter, and I mean it.
 
