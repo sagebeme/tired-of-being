@@ -37,7 +37,7 @@ for (const ch of chapters) for (const c of ch.concepts) {
 
 const plannedPages = chapters.reduce((s, c) => s + c.pages, 0);
 const writtenPages = Math.round(written.reduce((s, c) => s + c.words, 0) / WORDS_PER_PAGE);
-const percent = Math.min(100, Math.round((writtenPages / plannedPages) * 100));
+const percent = Math.round((written.length / chapters.length) * 100);
 
 // ---- Layout -------------------------------------------------------------
 // Awareness ribbon: teal and purple halves (prevention, support, remembrance, healing).
@@ -144,7 +144,7 @@ layout({
 </section>
 <section class="battery" aria-label="How much of the book is written">
   <div class="battery-cell"><span style="width:${percent}%"></span></div>
-  <p><strong>Battery at ${percent}%.</strong> ${written.length} of ${chapters.length} chapters written · about ${writtenPages} of ${plannedPages} planned pages. The book grows one phase at a time.</p>
+  <p><strong>Battery at ${percent}%.</strong> ${written.length} of ${chapters.length} chapters written · about ${writtenPages} pages so far (${plannedPages} were planned). The book grows one phase at a time.</p>
 </section>
 <section class="phases">
   <h2>Seven phases</h2>
